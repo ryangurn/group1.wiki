@@ -1,6 +1,6 @@
 Group 1 - Cold Calling Assistant 
 
-# Roster.py
+# [Roster.py](https://github.com/ryangurn/group1/wiki/Roster-(Class))
 Data structure for Student and Roster Class objects. A roster is a group of students. 
 * Interacts with
   * csvtest.txt
