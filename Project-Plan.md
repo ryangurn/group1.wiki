@@ -12,7 +12,7 @@
 | Date | Author | Description |
 | --- | --- | --- |
 |1/17/2020 | aa  | Created the initial document |
-|1/23/2020 | rg | Working on solidifying milestones |
+|1/23/2020 | rg | Working on solidifying decision making process |
 
 
 ## Project Plan
