@@ -27,6 +27,24 @@ For example, we delegated pairs for the SDS and SRS and had one person (Alex) pl
 
 We don’t have a single decision maker. We all use our experience and best judgement collectively to solve a problem reasonably. We have decided that some autonomy is agreeable when we have strong communication tools to ask questions with quick responses or document decisions. 
 
+When we are working through making decisions we will attempt to make decisions based on the following criteria:
+
+_(Most decisions will start out in the non-technical realm and then end up needing some additional technical considerations to be made. Thus this is meant to be a two part process, starting in the non-technical realm with documentation, discussion, and the specific outlined considerations. Then moving to the technical realm and including the additional considerations.)_
+
+**Non Technical Decisions:**
+1. How many resources (people, staff hours, equipment, libraries, etc) will be consumed by a modification of process?
+2. Will the outcome of the decision provide gain to the end user?
+3. What risk/reward will come from implementing the decision.
+4. Will making this decision impact any of the previous decisions made?
+
+**Technical Decisions:**
+
+1. Can a standalone prototype be developed within the specified amount of time?
+* Will the standalone prototype even produce significant gain to the user?
+2. What change to functionality will be incurred by the decision?
+3. What is the risk/reward to the user if the decision is to be made?
+4. Impact to expandability in the future.
+
 ### How will your team meet and how will it communicate?
 
 We use a project management tool called Asana* and Discord* which is a cloud messenger service. We use Office 365, specifically the cloud versions of Word, Excel and OneDrive to host documents. GitHub will be our preferred code repository.  
