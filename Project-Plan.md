@@ -1,0 +1,73 @@
+# Cold Call System 
+# Software Design Specification
+
+## Authors
+
+| Authors |
+| --- |
+| A. Archer (aa) - 1/17/2020 |
+| R. Gurnick (rg) - 1/23/2020 |
+
+## Project Plan Revision History
+| Date | Author | Description |
+| --- | --- | --- |
+|1/17/2020 | aa  | Created the initial document |
+|1/23/2020 | rg | Working on solidifying milestones |
+
+
+## Project Plan
+
+### How is your team organized? How is the work divided among team members?
+
+We have agreed to organize based on skillsets and with pairs working on components. There aren’t any official titles like “the python guru” or “the gui guy” or an elected leader. We all look at the tasks presented, and delegate based on skillset and availability during the given week. We have strong connectivity with cloud communication and storage so we can be very mobile and work remotely easily. The goal is no one person feels under or overworked unless we all feel the same. 
+
+For example, we delegated pairs for the SDS and SRS and had one person (Alex) play the manager working on both to completion with a focus on the Project Plan individually. 
+
+### How does your team make decisions?
+
+We don’t have a single decision maker. We all use our experience and best judgement collectively to solve a problem reasonably. We have decided that some autonomy is agreeable when we have strong communication tools to ask questions with quick responses or document decisions. 
+
+### How will your team meet and how will it communicate?
+
+We use a project management tool called Asana* and Discord* which is a cloud messenger service. We use Office 365, specifically the cloud versions of Word, Excel and OneDrive to host documents. GitHub will be our preferred code repository.  
+ 
+Asana: https://app.asana.com/ 
+Discord: https://discordapp.com/ 
+Office365: office.uoregon.edu  
+
+### What are your milestones?
+
+1. Refine on SRS, SDS, Project Plan after attempting to prototype some ideas 
+2. Complete revisions to initial SRS, SDS, and Project Plan.  
+3. Complete Development, & Testing of IO components  
+4. Complete Development, Integration, & Testing of participant data structure. 
+5. Complete Development, Integration, & Testing of daily log data structure. 
+6. Complete Development, Integration, & Testing of all data structures with the I/O component.  
+7. Complete Development, Integration, & Testing of IO + Import & Export Components 
+8. Complete Development, Integration, & Testing of components from milestone 2 and the testing component 
+9. Complete Development, Integration, & Testing of triggering components 
+10. Complete Development, Integration, & Testing of display components (app, roster, reporting, settings, dashboard) 
+11. Produce comprehensive testing data set.  
+12. Complete full unit and feature testing throughout the application  
+13. Bundle the application into an easy installer or app. 
+14. Complete user facing documentation.
+
+Groups and group leaders will be delegated before each round of prototyping. (if there will be groupings)
+
+### How individual and project progress will be monitored to keep track of who did what and when did they do it? 
+
+Asana and a provided timesheet should provide all the logistical reporting tools necessary. We use a lot of remote hosting which features tools that automatically track changes. This leaves a tremendous log of who did what when even as we merge work together so we can credit work as necessary. The given leader for a project will be required for logging work for group with an expected hour a week of work collecting, polling for and adding the data to the logs. We are not interested in keeping specific hours, only interested in total hours spent.  
+
+## Rationale
+
+### Why have you broken the system into these parts, and why have you chosen these particular steps to build the system?  
+
+We agreed as a group that prototyping would lend itself well to an iterative process. It would also help us break up work into pairs with some sort of leader taking responsibility for the group’s collective progress for the week. Having the elements be developed in isolation and then brought together will help spread some of the knowledge between the working groups. The benefit is in reducing bias for each person to know only a subset of the program as we all work together over a few iterations to link elements together. No individual element is too wildly complicated which should make meeting the deadlines reasonable given the quick time frame.
+
+### What are your risks and your risk reduction strategies? 
+
+Our biggest risk is with underestimating the time any given task will take. With that in mind we have doubled our estimated hours needed at every step. The scheduled timeframe is also designed to try and anticipate that. There is hope but no guarantee that we could get ahead of schedule and begin working on the last 10% sooner. There is risk that we could get ahead of schedule and not utilize the extra time because we stick to the earlier schedule and the only prevention is to avoid that mentality.  
+
+We have risks in using cloud systems. We all have the capability to create local hard copies but as a communication tool if office365, asana, or discord were to be disrupted we would have communication issues that might add extra time to resolve. The risk is reduced since the only real consequence would be lost time and these are relatively experienced companies with robust software. We have alternatives like phones and computer labs if things get apocalyptic.  
+ 
+We have risks inherent to group projects. People can get ill, can become overworked in other classes or otherwise overburdened and expectations can change rapidly. We all are reasonable people who understand the challenges and workloads of a student and as such we mitigate this issue by allowing some autonomy with decision making and the ability to work remotely. The responsibility is then not on meeting group schedules but on finishing something analogous to homework. The risks are that this adds an extra burden of communication. Which is hopefully mitigated by having a leader for a project and by having cloud communication tools.
