@@ -58,6 +58,20 @@ Groups and group leaders will be delegated before each round of prototyping. (if
 
 Asana and a provided timesheet should provide all the logistical reporting tools necessary. We use a lot of remote hosting which features tools that automatically track changes. This leaves a tremendous log of who did what when even as we merge work together so we can credit work as necessary. The given leader for a project will be required for logging work for group with an expected hour a week of work collecting, polling for and adding the data to the logs. We are not interested in keeping specific hours, only interested in total hours spent.  
 
+## Build Plan
+| # | Build Steps | Date Due | Academic Week |
+| - | - | - | - |
+| 1 | Setup logistics and tools (Delegate work for SRS, SDS, PP) | ASAP | W1 |
+| 2 | Complete initial SRS/SDS/PP | 1/17/20 | W2 |
+| 3 | Group decides on initial prototypes (GUI, Console, I/O Logic, etc) | 1/19/20 | W2 Weekend |
+| 4 | 1st Round of Prototypes (2-3 prototypes for 2-3 groups) | 1/21/20 @ 5pm | W3 |
+| 5 | Group Review of Prototype (Decide next round of prototypes) | 1/21/20 @ 5pm | W3 | 
+| 6 | 2nd Round of Prototypes (2-3 more prototypes) | 1/28/20 @ 5pm | W4 |
+| 7 | Group Review of Prototypes (Group meeting, figure out last prototype(s) or issues combining) | 1/28/20 @ 5pm | W4 | 
+| 8 | Final Prototype Finished | 1/21/20 | W4 | 
+| 9 | Punch List Started (assign or delegate) | 1/31/20 | 10 | Final Review (Punch List Completed) | 2/3/20 @2am | W5 |
+| 11 | Completed Product | 2/3/20 @10pm | W5 |
+
 ## Rationale
 
 ### Why have you broken the system into these parts, and why have you chosen these particular steps to build the system?  
