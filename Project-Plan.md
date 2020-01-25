@@ -14,6 +14,7 @@
 |1/17/2020 | aa  | Created the initial document |
 |1/23/2020 | rg | Working on solidifying decision making process |
 |1/23/2020 | rg | Working on adding extra specificity to communication procedures. |
+|1/23/2020 | rg | Continuing to work on communication and decision processes. In addition to milestones (they need to be more concrete) |
 
 
 ## Project Plan
