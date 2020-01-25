@@ -73,7 +73,7 @@ Asana: https://app.asana.com/
 Discord: https://discordapp.com/ 
 Office365: office.uoregon.edu  
 
-### What are your milestones?
+### Milestones
 
 1. Refine on SRS, SDS, Project Plan after attempting to prototype some ideas 
 2. Complete revisions to initial SRS, SDS, and Project Plan.  
@@ -92,7 +92,7 @@ Office365: office.uoregon.edu
 
 Groups and group leaders will be delegated before each round of prototyping. (if there will be groupings)
 
-### How individual and project progress will be monitored to keep track of who did what and when did they do it? 
+### Project Tracking 
 
 Asana and a provided timesheet should provide all the logistical reporting tools necessary. We use a lot of remote hosting which features tools that automatically track changes. This leaves a tremendous log of who did what when even as we merge work together so we can credit work as necessary. The given leader for a project will be required for logging work for group with an expected hour a week of work collecting, polling for and adding the data to the logs. We are not interested in keeping specific hours, only interested in total hours spent.  
 
@@ -112,11 +112,11 @@ Asana and a provided timesheet should provide all the logistical reporting tools
 
 ## Rationale
 
-### Why have you broken the system into these parts, and why have you chosen these particular steps to build the system?  
+### Plan Rationale
 
 We agreed as a group that prototyping would lend itself well to an iterative process. It would also help us break up work into pairs with some sort of leader taking responsibility for the group’s collective progress for the week. Having the elements be developed in isolation and then brought together will help spread some of the knowledge between the working groups. The benefit is in reducing bias for each person to know only a subset of the program as we all work together over a few iterations to link elements together. No individual element is too wildly complicated which should make meeting the deadlines reasonable given the quick time frame.
 
-### What are your risks and your risk reduction strategies? 
+### Risk Strategies
 
 Our biggest risk is with underestimating the time any given task will take. With that in mind we have doubled our estimated hours needed at every step. The scheduled timeframe is also designed to try and anticipate that. There is hope but no guarantee that we could get ahead of schedule and begin working on the last 10% sooner. There is risk that we could get ahead of schedule and not utilize the extra time because we stick to the earlier schedule and the only prevention is to avoid that mentality.  
 
