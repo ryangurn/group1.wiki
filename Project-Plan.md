@@ -38,6 +38,8 @@ _(Most decisions will start out in the non-technical realm and then end up needi
 2. Will the outcome of the decision provide gain to the end user?
 3. What risk/reward will come from implementing the decision.
 4. Will making this decision impact any of the previous decisions made?
+5. How does this help reinforce the software requirements specification?
+6. What changes will be needed within the software design specification to accommodate these adjustments?
 
 **Technical Decisions:**
 
