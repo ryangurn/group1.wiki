@@ -46,6 +46,8 @@ _(Most decisions will start out in the non-technical realm and then end up needi
 2. What change to functionality will be incurred by the decision?
 3. What is the risk/reward to the user if the decision is to be made?
 4. Impact to expandability in the future.
+5. Does this impact coupling of component?
+6. Where will this functionality be added and how will that impact cohesion within that component?
 
 ### Communication Procedure
 
