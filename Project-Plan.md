@@ -23,7 +23,18 @@
 
 Our team will generally organize in the following structure, which will include two or more groups of at most two people with one person from the team reserved to do general oversight. The person with general oversight will be given the extra responsibility of ensuring cohesion of documentation and work for the specific period. We have agreed to organize based on skillsets which will be in flux depending on task assignment. We all look at the tasks presented, and delegate based on skillset and availability during the given week. We have strong connectivity with cloud communication and storage so we can be very mobile and work remotely easily. The goal is no one person feels under or overworked unless we all feel the same. 
 
-For example, we delegated pairs for the SDS and SRS and had one person (Alex) play the manager working on both to completion with a focus on the Project Plan individually. 
+Each of our team members is listed below with some things that they are interested in or specialize in, these will generally help determine who works on what.
+
+Ryan Gurnick: I am comfortable with programming in most languages however I am not especially great with GUI's however I am actively working to change that. I am fairly comfortable with writing documentation for programmers or for business people.
+
+Alex Archer: WIP
+
+Cory Ingram: WIP
+
+Naser Alkhateri: WIP
+
+Sean Wilson: WIP
+
 
 ### Decision Making Considerations
 
