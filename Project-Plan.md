@@ -55,7 +55,14 @@ We as a team have consolidated out communication process to the following.
 1. First, as expected most ideas start with conversation * If conversation happens in person we will take notes and continue the conversation via discord.
 * If conversation happens online then it will originate in discord for continuity sake.
 2. Next, group members needed to be involved will be mentioned using '@<username>' which will trigger a discord notification. 
-3. Conversation will ensue and become formalized via Asana by generating a task or set of tasks.
+3. Conversation will ensue and become formalized via Asana by generating a task or set of tasks (We will call this a thread).
+4. From there we will monitor the task(s) officially via asana and record progress through there. 
+5. All formal decisions will be noted via asana to ensure consistency among team members and to divide work in an equitable way.
+6. Team members will be assigned to specific task(s) and will record official progress on the thread within asana.
+7. Thread will change states and have tags denoting what state it is currently in. (work in progress, testing, waiting, etc)
+8. When completed and integrated as intended the thread will be closed.
+
+In summary, Discord will act as a pseudo real world conversation that takes place asynchronously but allows for all of us to keep track of conversations. Discord will act as an extension of in person interactions allowing them to take place from great distances. Then the information that gets refined from those conversations via discord/in person interactions we will formalize in Asana and track progress from there forward.
  
 Asana: https://app.asana.com/ 
 Discord: https://discordapp.com/ 
