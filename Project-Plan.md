@@ -13,6 +13,7 @@
 | --- | --- | --- |
 |1/17/2020 | aa  | Created the initial document |
 |1/23/2020 | rg | Working on solidifying decision making process |
+|1/23/2020 | rg | Working on adding extra specificity to communication procedures. |
 
 
 ## Project Plan
@@ -23,7 +24,7 @@ We have agreed to organize based on skillsets and with pairs working on componen
 
 For example, we delegated pairs for the SDS and SRS and had one person (Alex) play the manager working on both to completion with a focus on the Project Plan individually. 
 
-### How does your team make decisions?
+### Decision Making Considerations
 
 We don’t have a single decision maker. We all use our experience and best judgement collectively to solve a problem reasonably. We have decided that some autonomy is agreeable when we have strong communication tools to ask questions with quick responses or document decisions. 
 
@@ -45,9 +46,16 @@ _(Most decisions will start out in the non-technical realm and then end up needi
 3. What is the risk/reward to the user if the decision is to be made?
 4. Impact to expandability in the future.
 
-### How will your team meet and how will it communicate?
+### Communication Procedure
 
-We use a project management tool called Asana* and Discord* which is a cloud messenger service. We use Office 365, specifically the cloud versions of Word, Excel and OneDrive to host documents. GitHub will be our preferred code repository.  
+We use a project management tool called Asana* and Discord* which is a cloud messenger service. We use Office 365, specifically the cloud versions of Word, Excel and OneDrive to host documents. GitHub will be our preferred code repository.
+
+We as a team have consolidated out communication process to the following.
+
+1. First, as expected most ideas start with conversation * If conversation happens in person we will take notes and continue the conversation via discord.
+* If conversation happens online then it will originate in discord for continuity sake.
+2. Next, group members needed to be involved will be mentioned using '@<username>' which will trigger a discord notification. 
+3. Conversation will ensue and become formalized via Asana by generating a task or set of tasks.
  
 Asana: https://app.asana.com/ 
 Discord: https://discordapp.com/ 
