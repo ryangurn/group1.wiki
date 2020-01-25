@@ -19,9 +19,9 @@
 
 ## Project Plan
 
-### How is your team organized? How is the work divided among team members?
+### Team Organization
 
-We have agreed to organize based on skillsets and with pairs working on components. There aren’t any official titles like “the python guru” or “the gui guy” or an elected leader. We all look at the tasks presented, and delegate based on skillset and availability during the given week. We have strong connectivity with cloud communication and storage so we can be very mobile and work remotely easily. The goal is no one person feels under or overworked unless we all feel the same. 
+Our team will generally organize in the following structure, which will include two or more groups of at most two people with one person from the team reserved to do general oversight. The person with general oversight will be given the extra responsibility of ensuring cohesion of documentation and work for the specific period. We have agreed to organize based on skillsets which will be in flux depending on task assignment. We all look at the tasks presented, and delegate based on skillset and availability during the given week. We have strong connectivity with cloud communication and storage so we can be very mobile and work remotely easily. The goal is no one person feels under or overworked unless we all feel the same. 
 
 For example, we delegated pairs for the SDS and SRS and had one person (Alex) play the manager working on both to completion with a focus on the Project Plan individually. 
 
