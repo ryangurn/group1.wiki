@@ -31,7 +31,7 @@ Alex Archer: Alex is familiar with a variety of languages with a specialty in so
 
 Cory Ingram: Cory is more familiar with C than Python so he is working to adapt to that change. Cory prefers to make games is looking forward to becoming more comfortable with python.
 
-Naser Alkhateri: WIP
+Naser Alkhateri: Naser is comfortable with a variety of programming languages from his experience with academic assignments. So far, he has mainly done console/terminal programming. Naser likes to create reliable code and thus tests it each step of the way to avoid complications.
 
 Sean Wilson: Sean is proficient with programming in python and is interested in programming user interfaces and interactive software. Sean also tends to plan out his own personal projects before writing code.
 
