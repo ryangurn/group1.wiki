@@ -25,15 +25,15 @@ Our team will generally organize in the following structure, which will include 
 
 Each of our team members is listed below with some things that they are interested in or specialize in, these will generally help determine who works on what.
 
-Ryan Gurnick: I am comfortable with programming in most languages however I am not especially great with GUI's however I am actively working to change that. I am fairly comfortable with writing documentation for programmers or for business people.
+Ryan Gurnick: Ryan is am comfortable with programming in most languages however, he is not specifically great with GUI's. Ryan is fairly comfortable with writing documentation for programmers or for business people.
 
-Alex Archer: WIP
+Alex Archer: Alex is familiar with a variety of languages with a specialty in software support and maintenance. Alex is very interested in the process of developing applications specifically on the coding side, seeing how things fit together. 
 
-Cory Ingram: WIP
+Cory Ingram: Cory is more familiar with C than Python so he is working to adapt to that change. Cory prefers to make games is looking forward to becoming more comfortable with python.
 
 Naser Alkhateri: WIP
 
-Sean Wilson: WIP
+Sean Wilson: Sean is proficient with programming in python and is interested in programming user interfaces and interactive software. Sean also tends to plan out his own personal projects before writing code.
 
 
 ### Decision Making Considerations
