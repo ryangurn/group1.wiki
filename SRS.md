@@ -40,24 +40,20 @@ The users of the cold-call software will be both instructors and students alike,
 There will be two modes of operation, the standard instructor mode and a test mode. The instructor mode is what will be used most often, it is what the instructor will be utilizing in the classroom. The test mode will be used just to test the functionality of the software. In either case the instructor will be the only person actively using the system under working conditions. 
 
 ### Operational Scenarios (Also Known as "Use Cases")
-(From the SRS provided by Anthony Hornof for CIS422, 2020) 
-
 _A. Day-to-day in-class usage_
 
-**Preconditions:** An instructor wants to encourage students to participate in class discussions, is comfortable “cold calling” on students, wants to be egalitarian (treat students equally) with her cold-calling, and uses a computer as part of her in-class presentations.
+**Preconditions:** The instructor wants to utilize the cold call system to encourage students to participate. The instructor assumes that the software randomizes the students in an equal way and is comfortable with using a computer for in-class presentations. The instructor however wants to ensure that the cold call system does not show up on the projected output but simply the computer screen of the instructor.
+1. The instructor arrived in the class, connects their computer to the projector, opens Powerpoint and the Cold Call software, and starts lecturing. (The instructor now has Powerpoint on the display as well as the Cold Call application [on the "on-deck" display], and can easily switch between the two).
+2. When needing to cold call a student during a lack of participation in class the instructor wants to check understanding of the students. The instructor asks a question or asks if the students have any comments on the previous content, waits as long as desired, and then no student responds. The instructor will then glance at their computer screen and see the Cold Call application window displaying four students names and pictures for easy reference. 
+3. The instructor can call on one of the students or list all four of the students names and ask if any of them have questions. The idea is that the instructor attempts to engage at least one of the students that are showing on the Cold Call application "on-deck" display.
+4. If a student "on-deck" participates then the instructor will click on the Cold Call application window (to bring it into focus) and then use the arrow keys to move the selector over to the students name/image. 
+5. When the instructor selects the student that participated they can push the down arrow to remove the student from the list (they will be added to the daily & term log). The student might also bring up a topic that requires further conversation later, potentially require some resources to be emailed, at which the instructor can push the up arrow to remove the student but add a flag to remind about the need for further interaction.
+6. After the instructor removes any student they will be replaced with a new student in the Cold Call Application queue. There will also be a record created in the daily log at this point that will include the following, `{flag: (x if true) (null if false)}\t {first name} {last name} <{email}> `
+7. At the end of class the instructor will close the Cold Call Application and check their Desktop for a new directory that contains the daily log. The instructor can see all of the students who participated during class and all flags in sequential order. 
 
-1. The instructor arrives in the classroom for a lecture, connects her computer to the 		projector, opens Powerpoint, greets the class, announces the lecture topics, asks if anyone has any questions, and starts lecturing from the slides.
-2. After lecturing for five minutes, the instructor wants to check in and see if students are understanding the material, and so she poses a question to the class. She waits ten seconds, but nobody answers.
-3. The instructor recalls that she has the cold-call-assist software installed on her laptop, and so she searches her hard drive for the program (such as, on a Mac, by typing command-space and the name of the program). This entire step takes less than 5 seconds.
-4. A list of four student names appears. They are “on deck” (as in baseball). Ideally, it is automatically positioned so that it minimally blocks the PowerPoint slide content, such as a horizontal list of names at the top of the display. The instructor switches the focus of the operating system back to the Powerpoint presentation, but the name window stays in front.
-5. The instructor notes that none of these students were cold called at the beginning or the end of the previous lecture, reassuring her that the system re-jumbles the names between runs.
-6. The instructor asks if any of the students in the list would like to answer the question. None volunteer, and so she cold calls on the third student in the list.
-7. After the student responds, the instructor thanks the student and removes the student from the list in one of the following two manners:  
-A. Arrow Key Input (preferred). (a) Press the left and right arrow keys to highlight the student’s name in the list. (b) Press a down arrow key to “drop” the name from the visible list without a flag, or (c) an up-arrow key to remove the name but also “raise” a flag for that student. 
-8. The fourth student on the list moves into the third position. A new student’s name appears in the fourth position.
-9. After class, the instructor reviews a list of students who responded to cold calls that day and notes a couple students who were flagged for one reason or another. She uses her mouse to copy from a list of preformatted strings of “Firstname Lastname ” that she can copy into the “To:” header of an email, and email encouragement to that student.
+(From the SRS provided by Anthony Hornof for CIS422, 2020) 
 
-**Postconditions**: The system, though it is not running, is completely ready for its next usage.
+
 
 _B. After class, the instructor reviews if any students might benefit from encouragement._
 
