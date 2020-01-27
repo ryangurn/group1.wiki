@@ -17,16 +17,15 @@
 |1/14/2020 | CTI/SW  | Initial modifications of the SRS document |
 | 1/15/2020 | SW  | Added sections 2.3, 2.4, 2.5, 2.6 |
 | 1/16/2020 | SW/AA | Continued Editing |
+| 1/26/2020 | RG | Updating and adding specificity |
 
 ## The Concept of Operations (ConOps)
 
 ### Current System or Situation
-Voluntary participation seems to be the norm in many classrooms today. A teacher will ask the class a question and then wait for a volunteer to answer it. If no student responds, then the teacher may either randomly choose a student to answer or answer the question themselves.
+Voluntary participation seems to be the norm in many classrooms today. A teacher will ask the class a question and then wait for a volunteer to answer it. If no student responds, then the teacher may either randomly choose a student to answer or answer the question themselves. Our team notes that using paper method while convenient it reduces the students faith in randomization. In most cases when instructors do cold call systems they will inadvertently select some of the same students over and over again without realizing. There do not appear to be any application that has the feature set which will be outlined below and in the Software Design Specification. 
 
 ### Justification for a New System
-The problem with voluntary participation is that many students end up not engaged in class. What most frequently occurs in a voluntary system is that only a small subset of the students actively responds to questions. Furthermore, the students who respond tend to be the students who are already doing well in the class, so the students who could most benefit from engagement are not the ones who get it.
-
-Some instructors may recognize this and attempt to call on people at random, but this method has issues of its own. Catching a student off-guard and asking them a question they are unprepared for may only serve to embarrass them, and while it may get them to momentarily engage in the class, it is not an effective long-term solution. 
+The problem that this application is attempting to fix is that many students are not engaged in the class and paper methods of randomizing students are not sufficient. The reason for developing this new system is an attempt to simplify the process of cold calling students and ensure randomization at the same time. That will help ensure that instructors are checking in with all students rather than an inadvertent subset. Moreover the application will help the instructor organize a variety of data that needs to be tracked and acted upon, thus reducing the workload on the instructor. 
 
 ### Operational Features of the Proposed System
 Our proposed software will address the issues with the current system by not only selecting students in a fair and random manner but also by giving them an opportunity to warm up. The system will randomly shuffle all students into a queue each time it is started. The software will then show a list of the four students at top of the queue so that these students can prepare themselves to answer a question or otherwise participate. The advantage of this is that students are more likely to stay focused in class knowing they are going to be expected to participate, also by using software to randomly select students we eliminate any subconscious bias of the instructor. Another advantage to our proposed software is that it will provide a method to quickly and discreetly flag students for follow ups after class, giving more opportunities for student engagement. 
