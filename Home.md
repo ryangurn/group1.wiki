@@ -10,6 +10,10 @@ Data structure for Student and Roster Class objects. A roster is a group of stud
 * Interacts with
   * csvtest.txt
   * tsvtest.txt ((may be formatted incorrectly))
+
+# [Queue.py](https://github.com/ryangurn/group1/wiki/Queue-(Class))
+Data structure for storing the students in shuffled order. 
+
 # main.py 
  Placeholder name for a program to putting student objects into a queue and retrieving. 
 * Interacts with
