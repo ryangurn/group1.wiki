@@ -6,8 +6,11 @@ Alex A. 1/27
 ***
 
 ```python
-#queue.py
+# Basic Queue data structure to interact with Student and Roster objects.
+# Author Naser. Reviewed by Alex Archer 
+# Docstrings added by Alex Archer
 
+#Imports from std library
 import queue
 import Roster
 import random
@@ -16,36 +19,45 @@ import csv
 import copy
 #os.path.isfile('./queue.csv')
 
-#check wich file to start
-#returns a queue for the deck
+#check which file to start
+#returns a queue containing students to be 
 
 def students_list():
+        """
+        Checks to see if there is an active Roster or if it needs to import a Roster. Then randomizes the Students in the Roster. Returns list of Students.
+        Args:
+        None
+        """
     student_roster = Roster.Roster()
     isQueue = os.path.isfile('./queue.csv')
 
-    #checks if there is an updated queue
+    #checks if there is an active and updated queue file
     if isQueue:
         student_roster.import_roster('queue.csv')
-    
     else:
         student_roster.import_roster('csvtest.csv')
-            #send list to randomize
+            #send list to randomizer
         student_roster.students = randomizer(student_roster.students)
     return student_roster.students
 
-#create_queue
 def create_queue(list):
-    #takes in a list and returns a queue
+        """
+        Takes a list and returns a queue
+        Args:
+        list - a list to be converted to a queue
+        """
     studentQ = queue.Queue()
     
     for i in range(len(list)):
         studentQ.put(list[i])
     return studentQ
 
-#randomizer for new queue
-#takes a list of objects randomizes first half
 def randomizer(studentList):
-    
+        """
+        Randomizes the first half of a Roster's Students with shuffle to provide a randomized list for the queue. Returns a list.
+        Args:
+        studentList - a list of Students
+        """
     first_half = len(studentList) // 2
     tempList = []
     for i in range(first_half):
@@ -57,12 +69,13 @@ def randomizer(studentList):
 
     return studentList
 
-
-#save during
-#export queue after each interaction
-#useful if user interupts the deck
-
 def export_queue_during(studentQ,deck):
+        """
+        A function to save data as the queue is being updated to the CSV. 
+        Args:
+        studentQ - a queue of Students.
+        deck - A student "on deck", one of four randomly chosen student entries in a list.
+        """
     #places on deck at the start of the queue.csv
     #to keep same students on deck for next use
     tempQ = queue.Queue()
@@ -77,8 +90,12 @@ def export_queue_during(studentQ,deck):
             out = tempQ.get()
             filewriter.writerow([out.first, out.last,out.ID,out.email,out.phonetic,out.reveal])
 
-#save after
 def export_queue_after(studentQ):
+        """
+        A function to save the queue after it's been updated. Doesn't return anything, writes output.
+        Args:
+        studentQ: a queue of Students
+        """
     size = studentQ.qsize()
     with open('queue.csv', 'w') as csvfile:
         filewriter = csv.writer(csvfile)
@@ -88,10 +105,14 @@ def export_queue_after(studentQ):
             filewriter.writerow([out.first, out.last,out.ID,out.email,out.phonetic,out.reveal])
 
 def remove_student(s_num,deck,studentQ):
-    #takes the number selected from the deck
-    #takes the next student in queue and replace it with the selected
-    #the student that was removed is placed at the end of the queue
-    
+        """
+        Takes the s_num student a deck out of of the queue and places them at end. Adds new student into the queue. 
+        Returns a deck which is a list of exactly 4 students.
+        Args:
+        s_num - student number index
+        deck - a list of Students on deck. Exactly 4 students.
+        studentQ - a queue of students
+        """    
     #decrement for list's index
     s_num -= 1
     deck[s_num] = studentQ.get()
@@ -100,7 +121,12 @@ def remove_student(s_num,deck,studentQ):
     return deck
 
 def on_deck(studentQ):
-    
+        """
+        A function to grab Students from studentQ and and place them at the end of a queue. 
+        Returns a tuple(?) of 4 student objects.
+        Args:
+        studentQ - a queue of Students.
+        """
     student1 = studentQ.get()
     student2 = studentQ.get()
     student3 = studentQ.get()
