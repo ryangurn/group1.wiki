@@ -1,8 +1,12 @@
-##Roster.py 
-#Code review for Roster.py 1/27/20. 
-#Authors: AA 1/27
+# Roster.py Code Review
+1/27/20 - Created
 
-`
+## Authors: 
+Alex A. 1/27
+
+***
+
+```python
 # Basic roster and student data structures
 # Author Cory Ingram. Reviewed by Alex Archer 
 # Docstrings added by Ryan Gurnick
@@ -113,4 +117,5 @@ class Roster:
 		None
 		"""
 		return '{self.students}'.format(self=self)
-`
+
+```
