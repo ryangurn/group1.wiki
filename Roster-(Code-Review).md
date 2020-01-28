@@ -16,11 +16,11 @@ import os.path
 
 ## TODO: **Can this automatically detect which format is being uploaded during the read?** 
 # Change between ',' and '\t' for csv or tsv
-delim = '\t'
+DELIM = '\t'
 
 class Student:
 	"""
-	Student Class
+	Student Class. Represents a student in an academic class with associated information.
 	functions:
 	__init__ -- initialize the student class
 	__repr__ -- representation of the student class
@@ -53,12 +53,12 @@ class Student:
 
 class Roster:
 	"""
-	Student Class
+	Roster Class. Represents a group of Student objects like a classroom roster.
 	functions:
 	__init__ -- initialize the student class
 	__str__ -- representation of the student class
-	import_roster -- allows importing of CSV/TSV based on delim
-	export_roster -- allowed exporting of roster to CSV/TSV based on delim
+	import_roster -- allows importing of CSV/TSV based on DELIM
+	export_roster -- allowed exporting of roster to CSV/TSV based on DELIM
 	"""
 
 	def __init__(self):
@@ -75,20 +75,20 @@ class Roster:
 		args:
 		filename -- the location at which the file to be imported is stored
 		globals used:
-		delim -- this will determine what deliminator is used and thus if its using TSV or CSV
+		DELIM-- this will determine what deliminator is used and thus if its using TSV or CSV
 		None
 		"""
         
         #csv files ends with .csv tsv files ends with .tsv
-        #temp delim switch
+        #temp DELIM switch
 		if filename[-3] == 'c':
-			delim = ','
+			DELIM = ',' #TO-DO: Add in else case or error handling? 
         
 		self.students.clear() # empties the student list on import
 		if os.path.exists(filename): # checks if the specified file exists
             
 			with open(filename) as csv_file: # opens the file
-				csv_reader = csv.reader(csv_file, delimiter=delim) # reads the csv data
+				csv_reader = csv.reader(csv_file, delimiter=DELIM) # reads the csv data
 				for row in csv_reader: # loops through each row
 					self.students.append(Student(row[0], row[1], row[2], row[3], row[4], row[5])) # appends the data into the list
 				csv_file.close() # closes the file
@@ -101,12 +101,12 @@ class Roster:
 		args:
 		None
 		globals used:
-		delim -- this will determine what deliminator is used and thus if its using TSV or CSV
+		DELIM -- this will determine what deliminator is used and thus if its using TSV or CSV
 		"""
 		expfile = open('export_roster.csv', 'w') # open the file stream
 		for student in self.students: # loop through the students stored in the roster
 			# output the file information with the correct delim and student
-			expfile.write('{student.first}{c}{student.last}{c}{student.ID}{c}{student.email}{c}{student.phonetic}{c}{student.reveal}\n'.format(student=student, c=delim))
+			expfile.write('{student.first}{c}{student.last}{c}{student.ID}{c}{student.email}{c}{student.phonetic}{c}{student.reveal}\n'.format(student=student, c=DELIM))
 		expfile.close()	# close the file stream
 
 	def __str__(self):
