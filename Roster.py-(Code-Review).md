@@ -1,4 +1,3 @@
-# Roster.py Code Review
 1/27/20 - Created
 
 ## Authors: 
