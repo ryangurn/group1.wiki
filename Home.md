@@ -5,6 +5,8 @@ Group 1 - Cold Calling Assistant
 * [SRS](https://github.com/ryangurn/group1/wiki/SRS)
 * [SDS](https://github.com/ryangurn/group1/wiki/SDS)
 
+***
+## Main Features (Wiki Links)
 # [Roster.py](https://github.com/ryangurn/group1/wiki/Roster-(Class))
 Data structure for Student and Roster Class objects. A roster is a group of students. 
 * Interacts with
@@ -14,10 +16,6 @@ Data structure for Student and Roster Class objects. A roster is a group of stud
 # [StudentQueue.py](https://github.com/ryangurn/group1/wiki/StudentQueue-(Class))
 Data structure for storing the students in shuffled order. 
 
-# main.py 
- Placeholder name for a program to putting student objects into a queue and retrieving. 
-* Interacts with
-  * queue.csv 
-  * students.csv 
-# guiprototype.py
+# GuiPrototype.py
 Framework GUI that displays 4 names (with space for pictures, other text features) and rotates highlighting based on key commands.
+
