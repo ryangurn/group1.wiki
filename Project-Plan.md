@@ -5,7 +5,7 @@
 
 | Authors |
 | --- |
-| A. Archer (aa) - 1/17/2020 |
+| A. Archer (aa) - 1/17/2020, 1/27/20 |
 | R. Gurnick (rg) - 1/23/2020 |
 
 ## Project Plan Revision History
@@ -21,11 +21,11 @@
 
 ### Team Organization
 
-Our team will generally organize in the following structure, which will include two or more groups of at most two people with one person from the team reserved to do general oversight. The person with general oversight will be given the extra responsibility of ensuring cohesion of documentation and work for the specific period. We have agreed to organize based on skillsets which will be in flux depending on task assignment. We all look at the tasks presented, and delegate based on skillset and availability during the given week. We have strong connectivity with cloud communication and storage so we can be very mobile and work remotely easily. The goal is no one person feels under or overworked unless we all feel the same. 
+Our team will generally organize in two or more groups of two people with one person from the team reserved for management tasks logistics. The person with oversight will be given the responsibility of ensuring cohesion of documentation and workload for the specific period. We all look at the tasks presented and delegate based on skillset and availability during the given time period. We have strong connectivity with cloud communication and storage so we can be very mobile and work remotely easily. The goal is no one person feels under or overworked unless we all feel the same. 
 
-Each of our team members is listed below with some things that they are interested in or specialize in, these will generally help determine who works on what.
+Each of our team members is listed below with some things that they are interested in or specialize in. These traits generally help influence who works on what.
 
-Ryan Gurnick: Ryan is am comfortable with programming in most languages however, he is not specifically great with GUI's. Ryan is fairly comfortable with writing documentation for programmers or for business people.
+Ryan Gurnick: Ryan is am comfortable with programming in most languages however, he is not specifically great with GUI's. Ryan is fairly comfortable with writing documentation for programmers or for business people. 
 
 Alex Archer: Alex is familiar with a variety of languages with a specialty in software support and maintenance. Alex is very interested in the process of developing applications specifically on the coding side, seeing how things fit together. 
 
@@ -38,47 +38,54 @@ Sean Wilson: Sean is proficient with programming in python and is interested in 
 
 ### Decision Making Considerations
 
-We don’t have a single decision maker. We all use our experience and best judgement collectively to solve a problem reasonably. We have decided that some autonomy is agreeable when we have strong communication tools to ask questions with quick responses or document decisions. 
+We don’t have a single decision maker. We all use our experience and best judgement collectively to solve a problem reasonably. We have decided that some autonomy is agreeable when we have strong communication tools to ask questions with quick responses or document decisions. We have an odd number of people in the group and so any non-debatable dispute would be solved by a simple vote. 
 
 When we are working through making decisions we will attempt to make decisions based on the following criteria:
 
 _(Most decisions will start out in the non-technical realm and then end up needing some additional technical considerations to be made. Thus this is meant to be a two part process, starting in the non-technical realm with documentation, discussion, and the specific outlined considerations. Then moving to the technical realm and including the additional considerations.)_
 
+<!--- I still have no clue what you are trying to say in the above paragraph. Could be clearer or lead into the following --->
+
 **Non Technical Decisions:**
-1. How many resources (people, staff hours, equipment, libraries, etc) will be consumed by a modification of process?
-2. Will the outcome of the decision provide gain to the end user?
-3. What risk/reward will come from implementing the decision.
-4. Will making this decision impact any of the previous decisions made?
-5. How does this help reinforce the software requirements specification?
-6. What changes will be needed within the software design specification to accommodate these adjustments?
+1. How many resources (people, staff hours, equipment, etc;) will be consumed by a modification?
+2. Will the outcome of the decision benefit the end user?
+3. What are the risks and rewards of implementing the decision? 
+4. Will making this decision impact any of the previous decisions made? (Will it create backwork?)
+5. How does this help reinforce the software requirements specifications (SRS)?
+6. What changes will be needed within the software design specification (SDS)?
 
 **Technical Decisions:**
 
-1. Can a standalone prototype be developed within the specified amount of time?
-* Will the standalone prototype even produce significant gain to the user?
-2. What change to functionality will be incurred by the decision?
-3. What is the risk/reward to the user if the decision is to be made?
-4. Impact to expandability in the future.
-5. Does this impact coupling of component?
-6. Where will this functionality be added and how will that impact cohesion within that component?
+1. Can a standalone prototype be developed within the given time?  
+<!-- Why wouldn't above and below be non technical? Its a logistics question -->
+2. Will the standalone prototype produce significant benefits to the user?
+3. What change to functionality will be mandated by the decision?
+4. What are the risks and rewards to the user?
+5. What is the impact to future maintenance or development?
+<!-- Above (5). I interpreted it to mean "what work is created or alleviated and does this decision close or open doors? -->
+6. Does this impact how components are linked together or interact?
+7. Where in the software will this functionality be added and how will that impact that component and it's linked elements?
 
 ### Communication Procedure
 
-We use a project management tool called Asana* and Discord* which is a cloud messenger service. We use Office 365, specifically the cloud versions of Word, Excel and OneDrive to host documents. GitHub will be our preferred code repository.
+We use a project management tool called Asana* and Discord* which is a cloud messenger service. We use Office 365, specifically the cloud versions of Word, Excel and OneDrive to host documents. GitHub will be our preferred code repository and used for code reviews.
 
 We as a team have consolidated out communication process to the following.
 
-1. First, as expected most ideas start with conversation * If conversation happens in person we will take notes and continue the conversation via discord.
-* If conversation happens online then it will originate in discord for continuity sake.
-2. Next, group members needed to be involved will be mentioned using '@<username>' which will trigger a discord notification. 
-3. Conversation will ensue and become formalized via Asana by generating a task or set of tasks (We will call this a thread).
-4. From there we will monitor the task(s) officially via asana and record progress through there. 
-5. All formal decisions will be noted via asana to ensure consistency among team members and to divide work in an equitable way.
-6. Team members will be assigned to specific task(s) and will record official progress on the thread within asana.
-7. Thread will change states and have tags denoting what state it is currently in. (work in progress, testing, waiting, etc)
+1. First we expect most ideas to start with conversation. 
+  * If conversation happens in person we will take notes and continue the conversation online with Discord.
+  * Online conversation that didn't originate in discord should be copied into or noted in Discord for logstics.
+2. Group members involved will be mentioned using '@<username>' which will trigger a Discord notification.
+  *Discord notifications will send to their PC and Phone immediately in a manner similar to a text message.  
+3. Conversation will ensue and become formalized via Asana by generating a task or set of tasks which we call a thread.
+4. We monitor the task(s) and their progress officially via Asana. 
+5. All formal decisions will be noted via Asana and Discord to ensure consistency among team members and to divide work in an equitable way.
+6. Team members will be assigned to specific task(s) and will record official progress on the thread within Asana and a cloud housted time sheet.
+7. The Asana thread will change states and have tags denoting what state it is currently in. 
+  * Things like work in progress, testing, waiting, etc;
 8. When completed and integrated as intended the thread will be closed.
 
-In summary, Discord will act as a pseudo real world conversation that takes place asynchronously but allows for all of us to keep track of conversations. Discord will act as an extension of in person interactions allowing them to take place from great distances. Then the information that gets refined from those conversations via discord/in person interactions we will formalize in Asana and track progress from there forward.
+In summary, Discord will act as real time conversation that takes place asynchronously but allows for all of us to keep track of conversations. Discord will act as an extension of in person interactions allowing them to take place from great distances by providing text and voice communication. Then the information that gets refined from those conversations via discord and in person interactions is formalized in Asana and progress is tracked from there.
  
 Asana: https://app.asana.com/ 
 Discord: https://discordapp.com/ 
@@ -88,24 +95,25 @@ Office365: office.uoregon.edu
 
 1. Refine on SRS, SDS, Project Plan after attempting to prototype some ideas 
 2. Complete revisions to initial SRS, SDS, and Project Plan.  
-3. Complete Development, & Testing of IO components  
-4. Complete Development, Integration, & Testing of participant data structure. 
-5. Complete Development, Integration, & Testing of daily log data structure. 
-6. Complete Development, Integration, & Testing of all data structures with the I/O component.  
-7. Complete Development, Integration, & Testing of IO + Import & Export Components 
-8. Complete Development, Integration, & Testing of components from milestone 2 and the testing component 
-9. Complete Development, Integration, & Testing of triggering components 
+3. Complete Development, & Testing of I/O components to read CSV/TSV.  
+4. Complete Development, Integration, & Testing of Student class data structure. 
+5. Complete Development, Integration, & Testing of Roster class data structure to include Student class. 
+6. Complete Development, Integration, & Testing of StudentQueue data structure with Import & Export components. 
+7. Complete Development, Integration, & Testing of the I/O with StudentQueue and Roster.  
+8. Complete Development, Integration, & Testing of GUI framework. 
+9. Complete Development, Integration, & Testing of StudentQueue and GUI. 
 10. Complete Development, Integration, & Testing of display components (app, roster, reporting, settings, dashboard) 
-11. Produce comprehensive testing data set.  
-12. Complete full unit and feature testing throughout the application  
+11. Produce comprehensive testing data set from SRS.  
+12. Complete full unit and feature testing throughout the application.
+<!-- I dont like this one above -->  
 13. Bundle the application into an easy installer or app. 
-14. Complete user facing documentation.
+14. Complete user, installation and technical documentation.
 
-Groups and group leaders will be delegated before each round of prototyping. (if there will be groupings)
+If there will be groupings the groups and group leaders will be delegated before each round of prototyping.
 
 ### Project Tracking 
 
-Asana and a provided timesheet should provide all the logistical reporting tools necessary. We use a lot of remote hosting which features tools that automatically track changes. This leaves a tremendous log of who did what when even as we merge work together so we can credit work as necessary. The given leader for a project will be required for logging work for group with an expected hour a week of work collecting, polling for and adding the data to the logs. We are not interested in keeping specific hours, only interested in total hours spent.  
+Asana and a provided timesheet should provide all the logistical reporting tools necessary. We use a lot of remote hosting which features tools that automatically track changes. This leaves a tremendous log of who did what when even as we merge work together so we can credit work as necessary. The given leader for a project will be required for logging work for group with an expected hour a week of work collecting, polling for and adding the data to the logs. We are not interested in keeping specific hours only in total hours spent.  
 
 ## Build Plan
 | # | Build Steps | Date Due | Academic Week |
