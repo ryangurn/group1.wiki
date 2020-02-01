@@ -4,6 +4,9 @@
 2. Put the downloaded directory on your computer into a location that can easily be accessed. We recommend `/Applications/Cold-Call` on mac 10.14.6.
 3. You may be asked for your administrator username and password to copy the directory into there.
 
+## Requirements for Installing
+- [macOS 10.14.6](https://support.apple.com/en-us/HT210190)
+- [Python 3.7.1 or newer](https://www.python.org/downloads/mac-osx/)
 
 # Running Cold Call
 1. Open up terminal on the computer
