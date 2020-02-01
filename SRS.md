@@ -57,7 +57,7 @@ _B. After class, the instructor reviews if any students might benefit from encou
 
 1. After class, when the instructor is ready to view the log for the day.
 2. Instructor opens up the application directory (_Recommended:_ `/Applications/Cold-Call`) and will see a file named `DailyLog.log` by default.
-3. The instructor opens the file named `DailyLog.log` from the applications directory. (This can be configured so the location might change with respect to the Applications directory, reference [Installation & Running](Installation-and-Running))
+3. The instructor opens the file named `DailyLog.log` from the applications directory. (This can be configured so the location might change with respect to the Applications directory, reference [Installation & Running](Installation-and-Running#file-paths))
 4. The instructor will see a list of all students that have been flagged or normally removed from the queue in the following format. The instructor can see all of the information recorded by the application for as long as desired. **Note**: This list will include more than a single day's worth of flags and removed students.
    `{Date(YYYY-MM-DD)}\t{X if flagged "" if not flagged}\t{First Name} {Last Name} <{Email}>`
 5. The instructor locates a student that they want to email with some extra information or recommendations. 
