@@ -8,8 +8,8 @@
 | S. Wilson (spw) - 1/16/2020 |
 | C. Ingram (cti) - 1/16/2020 |
 | R. Gurnick (rg) - 1/15/2020 |
-| N. Alkhateri (na) - 1/15/2020 | 
-| A. Archer (aa) - 1/17/2020 | 
+| N. Alkhateri (na) - 1/15/2020 |
+| A. Archer (aa) - 1/17/2020 |
 
 ## SRS Revision History
 | Date | Author | Description |
@@ -51,22 +51,22 @@ _A. Day-to-day in-class usage_
 6. After the instructor removes any student they will be replaced with a new student in the Cold Call Application queue. There will also be a record created in the daily log at this point that will include the following, `{flag: (x if true) (null if false)}\t {first name} {last name} <{email}> `
 7. At the end of class the instructor will close the Cold Call Application and check their Desktop for a new directory that contains the daily log. The instructor can see all of the students who participated during class and all flags in sequential order. 
 
-(From the SRS provided by Anthony Hornof for CIS422, 2020) 
-
-
-
 _B. After class, the instructor reviews if any students might benefit from encouragement._
 
-**Preconditions**: After class, in her office, the instructor knows that she did some cold calling in class that day, and that a student demonstrated special interest in a topic. She wants to email a conference paper on the topic to that student.  
+**Preconditions**: After class the instructor wants to review the cold calling that took place during lecture. There were a couple students that demonstrated interest in some additional information and resources. The instructor used the Cold Call application to flag some students and wants to now compose emails to the students with the additional information and resources.
 
-1. After class, in her office, the instructor opens the daily log file and reviews its contents.
-2. She sees the heading at the top of the file indicating that this is the daily log file for the coldcall-assist program.
-3. She sees today’s date immediately under that heading, and then one line for each cold call that she made that day. Each line is formatted as follows: “<” “>” The is blank if there was no flag, and “X” if there was. Such as: X Fatima Patel
-4. The instructor recalls that Fatima was breakdancing in class and did not hear when the instructor called on her, and wants to email a polite request to the student to practice her headspins outside of class. Or the instructor recalls that Fatima showed special interest in a topic, and wants to email a conference paper.
-5. The instructor drags her mouse cursor across the portion of the line that includes the student’s name and email address in brackets, issues a “copy” command (such as using the right mousebutton), and then pastes the string into the “To:” header of her email client.
-6. She composes and sends the email. 
+1. After class, when the instructor is ready to view the log for the day.
+2. Instructor opens up the application directory (_Recommended:_ `/Applications/Cold-Call`) and will see a file named `DailyLog.log` by default.
+3. The instructor opens the file named `DailyLog.log` from the applications directory. (This can be configured so the location might change with respect to the Applications directory, reference [Installation & Running](Installation-and-Running.md))
+4. The instructor will see a list of all students that have been flagged or normally removed from the queue in the following format. The instructor can see all of the information recorded by the application for as long as desired. **Note**: This list will include more than a single day's worth of flags and removed students.
+   `{Date(YYYY-MM-DD)}\t{X if flagged "" if not flagged}\t{First Name} {Last Name} <{Email}>`
+5. The instructor locates a student that they want to email with some extra information or recommendations. 
+6. The instructor highlights the subsection of the line that contains `{First Name} {Last Name} <{Email}>` (which was formatted with email in mind) and copies that text. Then the instructor pastes the string into the "To:" field within the email application of their choice.
+7. The instructor can compose the email as desired and send it when complete.
 
 **Postconditions**: The instructor is done with her after-class review. Students have been emailed.
+
+(From the SRS provided by Anthony Hornof for CIS422, 2020) 
 
 _C. Adjust the contents of the system a week into the term._
 
@@ -140,7 +140,7 @@ _Could Have_
 **Input Roster**:
 
 The input roster is the file that will contain all information about the students. The system will have a command to input the file. It will be a plain text file formatted in the following way or else the system will not read the file and display a useful error message:
- 
+
 ```<first_name><tab><last_name><tab><UO ID><email_address><tab><phonetic_spelling><tab><reveal_code><LF>```
 
 The `<reveal_code>` will be used to indicate details about this entry, such as if the photo will be displayed to other students in the classroom.
