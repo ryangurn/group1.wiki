@@ -18,7 +18,7 @@
 
 ## Pictures
 
-* **PICTURES_BY_DEFAULT allows the user to configure if pictures will be displayed overall or not. When this is `False` the 'on-deck' display will not show any student pictures, when it is `True` the 'on-deck' display will show all of the students pictures with the `reveal` is set to 1. (_Default:_ `False`)
+* **PICTURES_BY_DEFAULT** allows the user to configure if pictures will be displayed overall or not. When this is `False` the 'on-deck' display will not show any student pictures, when it is `True` the 'on-deck' display will show all of the students pictures with the `reveal` is set to 1. (_Default:_ `False`)
 
 ## Colors
 
