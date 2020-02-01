@@ -16,6 +16,10 @@
 * **DATA_PATH** is the name of the data file for the application, this is the file name that the application will look for respective to the applications current directory.
 * **DAILY_LOG_PATH** is the name and relative location of the daily log file to the application directory.
 
+## Pictures
+
+* **PICTURES_BY_DEFAULT allows the user to configure if pictures will be displayed overall or not. When this is `False` the 'on-deck' display will not show any student pictures, when it is `True` the 'on-deck' display will show all of the students pictures with the `reveal` is set to 1. (_Default:_ `False`)
+
 ## Colors
 
 * **BACKGROUND_COLOR** is the color of the background as a normal string representation. (_Default_: white) [Reference [Symbolic Color Names](https://www.tcl.tk/man/tcl8.4/TkCmd/colors.htm)]
