@@ -197,7 +197,7 @@ The response code will be an “X” if the student was flagged and blank otherw
 
 The system will export a file similar to the output roster that includes data about each student's performance in the class. This file will show the number of times the student has been flagged as well at the number of times the student was removed from the 'on-deck' display.
 
-**Display Names: 
+**Display Names**: 
 
 During classroom-use, the system will output names on the screen in plaintext as to allow students to see if they are on-deck to contribute to class discussion. (If the student has spoken to the instructor they can change the reveal code to ensure that the image shows a default image.)
 
