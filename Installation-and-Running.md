@@ -60,5 +60,5 @@ For the keybinds, if you would like to adjust this please reference: [Events and
 # Running Cold Call
 1. Open up terminal on the computer
 2. Change directory into the applications folder, if you followed the recommendation then run `cd /Applications/Cold-Call`
-3. Run `python main.py`
+3. Run `./start.sh`
 4. The graphical user interface will launch and start the application from there. 
