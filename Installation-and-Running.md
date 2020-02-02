@@ -11,6 +11,8 @@
 
 # Configurations
 
+**Please note that for any configuration changes to take effect you will need to restart the Cold Call Application for it to pick up the changes. (This should be very quick however so not to worry)**
+
 ## File Paths
 
 * **DATA_PATH** is the name of the data file for the application, this is the file name that the application will look for respective to the applications current directory.
