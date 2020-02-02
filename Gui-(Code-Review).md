@@ -2,6 +2,7 @@
 
 ## Authors: 
 Alex A. 1/27
+Ryan G. 2/01
 
 ***
 
@@ -21,14 +22,19 @@ from tkinter import *
 #---GUI Class-------------------------------------------------------------------
 #-------------------------------------------------------------------------------
 
-class coldCallGui:
-
+class coldCallGui: 
+    # Is this what we want to name the class? 
+	# Does it matter if we change this now or later? (It does not appear to matter all to much!)
+    
 #-------------------------------------------------------------------------------
 #---Initializer-----------------------------------------------------------------
 #-------------------------------------------------------------------------------
 
     def __init__(self):
 
+        
+        # I like that we are noting this is for testing... I am also glad that we have removed this in bringing the different components together
+        
         # !!! TODO: FOR TESTING PURPOSES ONLY !!!
         self.head = -1
         # self.queue = ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11"]
@@ -43,10 +49,14 @@ class coldCallGui:
         # used to determine which student select is on
         self.select = 1
 
+        # I like that this geometry is easy to change, lets consider setting the width using the system width. I think we have already made this adjustment.
+        
         # size of main window (short and wide for top of screen)
         self.main.geometry("1500x200")
         self.main.title("Welcome to Cold-Call Assist")
 
+        # the handling of the different frame is awesome. In future versions of this we should consider generalizing this code and functionality.
+        
         # 4 frames for the 4 students on deck
         self.left = Frame(self.main, borderwidth=2, relief="solid")
         self.right = Frame(self.main, borderwidth=2, relief="solid")
@@ -84,6 +94,8 @@ class coldCallGui:
         self.left2.pack(side="left", expand=True, fill="both")
         self.right2.pack(side="left", expand=True, fill="both")
 
+        # seems like keybinding is very simple but not global to macOS. It appears that it will only work when the window has focus. (Think of potential solutions to this, would we need third party libraries to deal with this?)
+        
         # keybinding the arrows to their functions
         self.main.bind('<Left>', self.leftKey)
         self.main.bind('<Right>', self.rightKey)
@@ -97,8 +109,10 @@ class coldCallGui:
 #---Queue Function for Testing--------------------------------------------------
 #-------------------------------------------------------------------------------
 
+	# I am glad to see that this has already been removed in the next version. This was a great way to test but has been replaced by the StudentQueue as far as I can see.
     def queueTest(self):
         # iterates through the queue and loops back around at the end
+       	# nice and simple solution
         if ((self.head + 1) >= self.max):
             self.head = 0
         else:
@@ -214,3 +228,9 @@ if __name__ == '__main__':
 
 #-------------------------------------------------------------------------------
 ```
+
+## Notes
+
+1. I love how simplistic the code is compared to what we documented originally in the SDS. This allows for ease of development for the future. 
+2. There are a variety of places where there are pieces of testing functionality which are wonderful to see in this prototype and we should work to remove that and replace it will the adequate connection to the integrated components.
+3. Ensure that the code continues to be readable and most importantly the variable names are concise but descriptive. 

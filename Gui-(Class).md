@@ -6,3 +6,5 @@ Icons made by <a href="https://www.flaticon.com/authors/smashicons" title="Smash
 
 ## Code Review 
 1-27-20 - [GuiPrototype.py](https://github.com/ryangurn/group1/wiki/Gui-(Code-Review)) - AA
+
+2-01-20 - [Main.py](Gui-(Code-Review)-Secondary) - RG
