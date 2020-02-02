@@ -145,32 +145,37 @@ _Should Have_
 
 _Could Have_
 * Photo Integration with UI
+  * The application does have photo integration within the UI mainly to help the user match the name to the students face within class time. We have noticed that a major issue is that the instructor does not have an easy way to determine attendance quickly and hypothesized that providing the students image would augment the instructors ability. 
 * Flexible Key binding System
+  * The application will have a way to change keybinds. Initially it will be pretty simple, just an `app.ini` file that will allow the user to specify the keybinds along with a variety of other configuration settings. At this point we attempted to provide a viable way of modifying configurations without adding too much technical complexity to the user interface.
+  * We do think that adding functionality for the user in the form of a user interface for this would be a feature set that could be added in a future development cycle. 
 
 _Will not have_
 
 * Random Distribution Verification Mode 
-* A Photo-Based Name-Learning System 
+  * The user will be able to determine this information via the end of term report. It calculates the total number of times the user has been called and the total number of times the user has been flagged. In general the total number of times the user has been called is the better metric but it will give the instructor an idea of the distribution. We did not include a specific mode that the user can go into in order to verify this however it will be calculable by the instructor to reassure students. 
+* A Photo-Based Name-Learning System
+  * The requirements at this point do not include a photo-based name learning system however we want to include flexibility for the future to add functionality for this feature. At this point there is noting precluding this from being added to another development cycle, in-fact we have included phonetic name even though we do not use it within the application at all.
 
 ### External Interfaces
 
-(From SRS provided by Anthony Hornof, 2020) 
-
 **Input Roster**:
 
-The input roster is the file that will contain all information about the students. The system will have a command to input the file. It will be a plain text file formatted in the following way or else the system will not read the file and display a useful error message:
+The input roster is the file that will contain all information about the students. The system will have a menu option to import the file. It will be a plain text file formatted in the following way or else the system will not read the file and display a useful error message:
 
-```<first_name><tab><last_name><tab><UO ID><email_address><tab><phonetic_spelling><tab><reveal_code><LF>```
+```{First Name}\t{Last Name}\t{UO ID}\t{Email}\t{Phonetic Spelling}\t{Reveal Boolean}\n```
 
-The `<reveal_code>` will be used to indicate details about this entry, such as if the photo will be displayed to other students in the classroom.
+The `<reveal_code>` will be used to indicate details about this entry, such as if the photo will be displayed to other students in the classroom. This is intended to be a boolean value: (zero, one, true, or false)
 
-`<LF>` is a Unix line feed character.  
+`\t` is the tab character.
+
+`\n` is the new line character  
 
 The first line of the file, up until the first `<LF>`, will be a comment that is not modified by the system, both when reading from and writing to the file. 
 
 **Student photo data**: 
 
-Student photos will be kept in a folder, where each file is named the ID of the student pictured. They will be used to allow the professor to identify their students.
+Student photos will be kept in a folder, where each file is named the ID of the student pictured. They will be used to allow the professor to identify their students. There will be additional images that act as defaults when the provided data sets are imported. 
 
 **Keystrokes**: 
 
@@ -182,21 +187,19 @@ The system will have a command to export the class roster. When exporting a rost
 
 **Log File Output**: 
 
-After each usage of the software a plain text file with a log of the days cold calls will 
+After each usage of the 'on-deck' display a plain text file with a log of the days cold calls will be generated. The first item on each line will be the date in the following form `YYYY-MM-DD`. Then for each cold call made that day there will be a line formatted as follows: 
 
-be generated. The top of the file will indicate that it is the log file and will include the date           generated so that it will be easily recognizable. Then for each cold call made that day there will be a line formatted as follows: 
-
-```<response_code><tab><first_name><last_name> <<email_address>>```
+```{DATE(YYYY-MM-DD)}\t{Flag}\t{First Name} {Last Name} <{Email}>```
 
 The response code will be an “X” if the student was flagged and blank otherwise.
 
 **Summary Performance File**: 
 
-The system will export a file similar to the output roster that includes data about each student's performance in the class. This file will show students participation as well as flags the student received.
+The system will export a file similar to the output roster that includes data about each student's performance in the class. This file will show the number of times the student has been flagged as well at the number of times the student was removed from the 'on-deck' display.
 
-**Display Names (student view)**: 
+**Display Names: 
 
-During classroom-use, the system will output names on the screen in plaintext as to allow students to see if they are on-deck to contribute to class discussion. 
+During classroom-use, the system will output names on the screen in plaintext as to allow students to see if they are on-deck to contribute to class discussion. (If the student has spoken to the instructor they can change the reveal code to ensure that the image shows a default image.)
 
 ### Functions
 
