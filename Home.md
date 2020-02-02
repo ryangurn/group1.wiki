@@ -2,7 +2,7 @@ Group 1 - Cold Calling Assistant
 
 # Quick Links
 * [Project Plan](https://github.com/ryangurn/group1/wiki/Project-Plan)
-* [SRS](https://github.com/ryangurn/group1/wiki/SRS)
+* [SRS](https://github.com/ryangurn/group1/wiki/SRS) ([SRS Condensed](https://github.com/ryangurn/group1/wiki/SRS-Condensed))
 * [SDS](https://github.com/ryangurn/group1/wiki/SDS)
 * [Installation & Running](https://github.com/ryangurn/group1/wiki/Installation-and-Running)
 
