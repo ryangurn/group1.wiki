@@ -120,9 +120,12 @@ _Must Have_
    1. The user interface for this application was kept simple to ensure that there is ease of use for all parties. There is only one main portion to the user interface that is the center of all functionality and contains minimal information or clutter.
 2. Indications of students flagged or removed should be extremely clear while not slowing the instructor down.
    1. We want to ensure that it is easy for the users to know when a user is flagged or removed from the queue when needed. We have provided the ability to color the window based on which action is being performed. For example, when flagging by default it will display a red border and when removing a student by default it will display a green border.
-* The student data will reside in a roster file adhering to a specified format 
+* The student data will reside in a roster file adhering to a specified format.
+  * The students information will be stored in a single required application file that is named based on the config variable (`DATA_PATH`) (Reference the [configuration information](Installation-and-Running#file-paths)). It will be stored as a CSV using the [python standard library](https://docs.python.org/3.7/library/csv.html).
 * Student data will be stored in a queue and saved to the file system when a change is made.
-* Exiting the System/Autosave (No lost data at the end of use) 
+  * The information for the currently utilized queue will be stored in a file that is named based on the config variable ('`DATA_PATH`_queue.csv') (Reference the [configuration information](Installation-and-Running#file-paths)). It will be stored as a CSV using the [python standard library](https://docs.python.org/3.7/library/csv.html).
+* Exiting the System/Autosave (No lost data at the end of use)
+  * The application is intended to work without the need for saving information at any given time unless desired. All changes and data needed are saved in close to real time allowing the instructor to interact with the application without the need to worry about saving when closing the application. 
 
 _Should Have_
 * PowerPoint is the active application, but the Cold Call window is the foreground window. Keyboard input controls application. 
