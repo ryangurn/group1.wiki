@@ -109,12 +109,19 @@ _E. Preparation at the start of the term._
 _Must Have_
 * Instructor-System Interactions 
 1. Call on students and remove them from the “on deck” list. Flag students if need be. 
-2. Instructor should be able to input their own data into the system 
+   1. The entire application is centered around the instructors interaction with the application during class and their ability to utilize it with ease. There is only a single application display, "on-deck", which provided this functionality while remaining quick and simple.
+2. Instructor should be able to input their own data into the system. 
+   1. The instructor is able to input data in to the system using the menu options available when viewing the 'on-deck' display. The instructor can upload CSV files or TSV files that contain the student data. Within the 'on-deck' display you can select the File menu > Import Roster.
 3. Instructor should be able to export files created by the system for reference 
+   1. The instructor can export data from the system at in the form of a report that tracks the number of times a student has been flagged or called upon. This will be available via the File menu > Export Roster as > (CSV/TSV/TXT). 
+   2. The instructor will also see the daily log automatically generated as they interact with the 'on-deck' display. This will show a chronological list of all students flagged or called upon, but will not list metadata such as the number of times being flagged.
 * Display 
 1. Both students and instructors need to easily see the UI 
+   1. The user interface for this application was kept simple to ensure that there is ease of use for all parties. There is only one main portion to the user interface that is the center of all functionality and contains minimal information or clutter.
+2. Indications of students flagged or removed should be extremely clear while not slowing the instructor down.
+   1. We want to ensure that it is easy for the users to know when a user is flagged or removed from the queue when needed. We have provided the ability to color the window based on which action is being performed. For example, when flagging by default it will display a red border and when removing a student by default it will display a green border.
 * The student data will reside in a roster file adhering to a specified format 
-* Student data will be stored in a queue 
+* Student data will be stored in a queue and saved to the file system when a change is made.
 * Exiting the System/Autosave (No lost data at the end of use) 
 
 _Should Have_
