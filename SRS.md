@@ -129,17 +129,26 @@ _Must Have_
 
 _Should Have_
 * PowerPoint is the active application, but the Cold Call window is the foreground window. Keyboard input controls application. 
+  * The application will reside in the foreground above the other windows. If the user decides to hide it they can use the global [macOS keyboard shortcuts](https://support.apple.com/en-us/HT201236) to hide the window, or click the yellow circle in the top left corner of the window. That being said there is no ability for the cold call application to utilize keybinds when the window is not in [focus](https://en.wikipedia.org/wiki/Focus_(computing)). Please note that the keybinds will work only when the user has selected the window, this is due to macOS permissions within the operating system.
 * Roster Input and Output 
-1. Data is stored in roster files that are read and written to at each system open/close 
+  * This feature has been completely implemented at this time and the user can input user data using the File menu > Import option.
+1. Data is stored in roster files that are read and written to at each system open/close.
+   1. The user can access the data file at any time by opening up the file located at the configuration variable named `DATA_PATH`.
 * Realistic Sample Data 
-1. Test mode has sample data associated to make testing easier 
+  * We need this information when building this application and throughout testing. When looking in the [repository](https://github.com/ryangurn/group1/tree/master/testfiles) on github then there are files named: `csvtest.csv`, `csvtest.txt`, `tsvtest.csv`, `tsvtest.txt`, `tsvtest.tsv`
+1. Test mode has sample data associated to make testing easier.
+   1. This specific functionality was not included directly in the current version of the application as it adds extra complexity to the user interface. We decided that this would take more time to develop and would be something that could come in a future iteration of the prototyping cycle. (We need to determine more about risk vs reward for this feature to determine if the added complexity will provided a substantially more functional application.)
 * System Startup (Double-Click) 
-1. Application boots-up on a double click 
-* A subsystem to test the main system with, available only to power-users from the command line 
+  * The cold call application will have a single file that will start it up and to make it easy and flexible it will be a normal sh script named `Start.sh` that will launch the application along with a terminal window to track progress.
+* A subsystem to test the main system with, available only to power-users from the command line.
+  * The application does not have a formal subsystem for testing the entire application however we have built tests that are interactive via the terminal interface for programmers and developers. 
 
 _Could Have_
-* Change-related requirements 
-1. Easily change comma separated vs. space separated roster files 
+* Photo Integration with UI
+* Flexible Key binding System
+
+_Will not have_
+
 * Random Distribution Verification Mode 
 * A Photo-Based Name-Learning System 
 
