@@ -1,4 +1,4 @@
-The config class handles the configurations for the application and allow the user to control it with ease. 
+The config class handles the configurations for the application and allow the user to control it with ease. **(NOTE: All configuration information is within the [Installing & Running Guide](Installation-and-Running)
 
 ## Purpose
 
