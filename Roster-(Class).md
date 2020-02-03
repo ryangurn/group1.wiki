@@ -12,7 +12,7 @@ This compoent contains two classes. The first is the roster class that will be t
 
 ## Figures
 
-![Figure 2](img\RosterUML.png)
+![Figure 2](.\img\RosterUML.png)
 
 ## Students
 
