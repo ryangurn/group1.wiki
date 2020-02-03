@@ -26,8 +26,10 @@
 1. Import Roster - use the import roster button to import your own data into cold-call assist in csv or tsv format
 ![importroster](https://user-images.githubusercontent.com/46804230/73700637-e8eddf80-469b-11ea-9373-104d3c5867fd.gif)
 
+
 2. Export Roster - use the export roster button to choose to export the roster data in csv, tsv or txt format
 ![exportas](https://user-images.githubusercontent.com/46804230/73701144-6e25c400-469d-11ea-9764-4064217ab185.gif)
+
 
 3. Other Options
 3.1. Export Term Report - Exports the accumulated data for the entire term
@@ -35,6 +37,7 @@
 3.3. Open Daily Log - Opens the daily log file for viewing
 3.4. Exit - Quits the application saving all relevant data
 ![OTHEROPTIONS](https://user-images.githubusercontent.com/46804230/73701271-dd9bb380-469d-11ea-8110-ef447a1aba40.gif)
+
 
 # Configurations
 
