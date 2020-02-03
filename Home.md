@@ -14,6 +14,6 @@ Data structure for Student and Roster Class objects. A roster is a group of stud
 # [StudentQueue.py](https://github.com/ryangurn/group1/wiki/StudentQueue-(Class))
 Data structure for storing the students in shuffled order. 
 
-# [Gui.py](https://github.com/ryangurn/group1/wiki/Gui-(Class))
+# [main.py](https://github.com/ryangurn/group1/wiki/Main-(Class))
 Framework GUI that displays 4 names (with space for pictures, other text features) and rotates highlighting based on key commands.
 
