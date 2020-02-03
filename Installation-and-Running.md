@@ -22,7 +22,7 @@
 4. The graphical user interface will launch and start the application from there.
 <img width="1440" alt="Screen Shot 2020-02-03 at 11 51 11 AM" src="https://user-images.githubusercontent.com/46804230/73686375-b2549c80-467c-11ea-9130-525a5fbe7e68.png">
 
-##Features
+## Features
 1. Import Roster - use the import roster button to import your own data into cold-call assist in csv or tsv format
 ![importroster](https://user-images.githubusercontent.com/46804230/73700637-e8eddf80-469b-11ea-9373-104d3c5867fd.gif)
 
