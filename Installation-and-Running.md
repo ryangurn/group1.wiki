@@ -9,6 +9,12 @@
 - [macOS 10.14.6](https://support.apple.com/en-us/HT210190)
 - [Python 3.7.1 or newer](https://www.python.org/downloads/mac-osx/)
 
+# Running Cold Call
+1. Open up terminal on the computer
+2. Change directory into the applications folder, if you followed the recommendation then run `cd /Applications/Cold-Call`
+3. Run `./start.sh`
+4. The graphical user interface will launch and start the application from there. 
+
 # Configurations
 
 **Please note that for any configuration changes to take effect you will need to restart the Cold Call Application for it to pick up the changes. (This should be very quick however so not to worry)**
@@ -58,9 +64,3 @@ For the keybinds, if you would like to adjust this please reference: [Events and
 * **KEYBIND_PICTURES** is the keybind value for showing pictures in the 'on-deck' display, normally accessible from the Options Menu > Include Pictures? > Use pictures. (_Default:_ `<Control-p>`)
 * **NO_PICTURES_KEYBIND** provides the option for the user to setup a keybind to hide pictures from the 'on-deck' display. (_Default:_ `True`)
 * **KEYBIND_NO_PICTURES** is the keybind value for showing pictures in the 'on-deck' display, normally accessible from the Options Menu > Include Pictures? > Do not use pictures. (_Default:_ `<Alt-p>`)
-
-# Running Cold Call
-1. Open up terminal on the computer
-2. Change directory into the applications folder, if you followed the recommendation then run `cd /Applications/Cold-Call`
-3. Run `./start.sh`
-4. The graphical user interface will launch and start the application from there. 
