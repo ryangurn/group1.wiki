@@ -3,7 +3,9 @@
 1. Go to [group1's repo](https://github.com/ryangurn/group1) and click the 'clone or download' button. Then click 'download zip'
 <img width="315" alt="Screen Shot 2020-02-03 at 11 44 12 AM" src="https://user-images.githubusercontent.com/46804230/73685955-f2ffe600-467b-11ea-89c6-9aae8fe42f6a.png">
 
-2. Put the downloaded directory on your computer into a location that can easily be accessed. We recommend `/Applications/Cold-Call` on mac 10.14.6.
+2. Put the downloaded directory on your computer into a location that can easily be accessed. We recommend `/Applications/Cold-Call` on mac 10.14.6. Expand the zip file by double-clicking.
+<img width="619" alt="Screen Shot 2020-02-03 at 11 48 48 AM" src="https://user-images.githubusercontent.com/46804230/73686181-5853d700-467c-11ea-8c93-aadbd56493b6.png">
+
 3. You may be asked for your administrator username and password to copy the directory into there.
 4. Once the application is copied to the desired folder, the user has the ability to add some additional configurations in the `app.ini` file.
 
@@ -15,7 +17,10 @@
 1. Open up terminal on the computer
 2. Change directory into the applications folder, if you followed the recommendation then run `cd /Applications/Cold-Call`
 3. Run `./start.sh`
-4. The graphical user interface will launch and start the application from there. 
+<img width="620" alt="Screen Shot 2020-02-03 at 11 50 10 AM" src="https://user-images.githubusercontent.com/46804230/73686281-8802df00-467c-11ea-9b33-9b6caf9b027f.png">
+
+4. The graphical user interface will launch and start the application from there.
+<img width="1440" alt="Screen Shot 2020-02-03 at 11 51 11 AM" src="https://user-images.githubusercontent.com/46804230/73686375-b2549c80-467c-11ea-9130-525a5fbe7e68.png">
 
 # Configurations
 
