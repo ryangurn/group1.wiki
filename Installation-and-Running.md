@@ -1,6 +1,7 @@
 # Installation
 
 1. Go to [group1's repo](https://github.com/ryangurn/group1) and click the 'clone or download' button.
+<img width="315" alt="Screen Shot 2020-02-03 at 11 44 12 AM" src="https://user-images.githubusercontent.com/46804230/73685955-f2ffe600-467b-11ea-89c6-9aae8fe42f6a.png">
 2. Put the downloaded directory on your computer into a location that can easily be accessed. We recommend `/Applications/Cold-Call` on mac 10.14.6.
 3. You may be asked for your administrator username and password to copy the directory into there.
 4. Once the application is copied to the desired folder, the user has the ability to add some additional configurations in the `app.ini` file.
