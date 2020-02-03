@@ -74,6 +74,31 @@ import_roster(filename):
 
 This function will prepare the formatting for exporting the roster file back to the user with some added metrics like number of flags, and number of times called.
 
+```
+export_roster(filename, dlm):
+	exportfile = open filename with write permissions
+	write the header to exportfile
+	
+	for students in self.students:
+		output the roster information one student at a time using dlm to determine if TSV/CSV
+	
+	close the file
+```
+
 ### export_term_report
 
 This function will prepare the formatting for exporting the end of term report back to the user with the number of flags and number of times called.
+
+```
+export_term_report(filename, dlm):
+	import the current queue back into the roster
+	
+	exportfile = open filename with write permissions
+	write the header to exportfile
+	
+	for students in self.students:
+		output the roster information one student at a time using dlm to determine if TSV/CSV
+	
+	close the file
+```
+
