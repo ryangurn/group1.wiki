@@ -5,6 +5,7 @@ Group 1 - Cold Calling Assistant
 * [SRS](https://github.com/ryangurn/group1/wiki/SRS) ([SRS Condensed](https://github.com/ryangurn/group1/wiki/SRS-Condensed))
 * [SDS](https://github.com/ryangurn/group1/wiki/SDS)
 * [Installation & Running](https://github.com/ryangurn/group1/wiki/Installation-and-Running)
+* [User Documentation](User-Documentation)
 
 ***
 ## Main Features (Wiki Links)
