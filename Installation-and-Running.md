@@ -24,17 +24,16 @@
 
 ## Features
 ### Import Roster
-Use the import roster button to import your own data into cold-call assist in csv or tsv format
 ![chooses](https://user-images.githubusercontent.com/46804230/73701879-ca89e300-469f-11ea-8364-e9a4f0bcc57b.gif)
-
+Use the import roster button to import your own data into cold-call assist in csv or tsv format
 
 ### Export Roster
-Use the export roster button to choose to export the roster data in csv, tsv or txt format
 ![exportas](https://user-images.githubusercontent.com/46804230/73701144-6e25c400-469d-11ea-9764-4064217ab185.gif)
+Use the export roster button to choose to export the roster data in csv, tsv or txt format
 
 ### Use Pictures
-Use this selection to either show or hide student pictures
 ![usepicssmall](https://user-images.githubusercontent.com/46804230/73701603-ee98f480-469e-11ea-8436-6f579c7cb008.gif)
+Use this selection to either show or hide student pictures
 
 ### Other Features
 ![OTHEROPTIONS](https://user-images.githubusercontent.com/46804230/73701271-dd9bb380-469d-11ea-8110-ef447a1aba40.gif)
