@@ -23,23 +23,23 @@
 <img width="1440" alt="Screen Shot 2020-02-03 at 11 51 11 AM" src="https://user-images.githubusercontent.com/46804230/73686375-b2549c80-467c-11ea-9130-525a5fbe7e68.png">
 
 ## Features
-1. Import Roster - use the import roster button to import your own data into cold-call assist in csv or tsv format
+### Import Roster - use the import roster button to import your own data into cold-call assist in csv or tsv format
 ![importroster](https://user-images.githubusercontent.com/46804230/73700637-e8eddf80-469b-11ea-9373-104d3c5867fd.gif)
 
 
-2. Export Roster - use the export roster button to choose to export the roster data in csv, tsv or txt format
+### Export Roster - use the export roster button to choose to export the roster data in csv, tsv or txt format
 ![exportas](https://user-images.githubusercontent.com/46804230/73701144-6e25c400-469d-11ea-9764-4064217ab185.gif)
 
-3. Use Pictures - Use this selection to either show or hide student pictures
+### Use Pictures - Use this selection to either show or hide student pictures
 ![usepicssmall](https://user-images.githubusercontent.com/46804230/73701603-ee98f480-469e-11ea-8436-6f579c7cb008.gif)
 
-4. Export Term Report - Exports the accumulated data for the entire term
+### Export Term Report - Exports the accumulated data for the entire term
 
-5. Open Data File - Opens the data file for easy editing
+### Open Data File - Opens the data file for easy editing
 
-6. Open Daily Log - Opens the daily log file for viewing
+### Open Daily Log - Opens the daily log file for viewing
 
-7. Exit - Quits the application saving all relevant data
+### Exit - Quits the application saving all relevant data
 ![OTHEROPTIONS](https://user-images.githubusercontent.com/46804230/73701271-dd9bb380-469d-11ea-8110-ef447a1aba40.gif)
 
 
