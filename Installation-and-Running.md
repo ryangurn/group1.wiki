@@ -36,16 +36,17 @@ Use the export roster button to choose to export the roster data in csv, tsv or 
 Use this selection to either show or hide student pictures
 ![usepicssmall](https://user-images.githubusercontent.com/46804230/73701603-ee98f480-469e-11ea-8436-6f579c7cb008.gif)
 
-### Export Term Report
+### Other Features
+#### Export Term Report
 Exports the accumulated data for the entire term
 
-### Open Data File
+#### Open Data File
 Opens the data file for easy editing
 
-### Open Daily Log
+#### Open Daily Log
 Opens the daily log file for viewing
 
-### Exit
+#### Exit
 Quits the application saving all relevant data
 ![OTHEROPTIONS](https://user-images.githubusercontent.com/46804230/73701271-dd9bb380-469d-11ea-8110-ef447a1aba40.gif)
 
