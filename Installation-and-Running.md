@@ -25,7 +25,7 @@
 ## Features
 ### Import Roster
 Use the import roster button to import your own data into cold-call assist in csv or tsv format
-![importroster](https://user-images.githubusercontent.com/46804230/73700637-e8eddf80-469b-11ea-9373-104d3c5867fd.gif)
+![chooses](https://user-images.githubusercontent.com/46804230/73701879-ca89e300-469f-11ea-8364-e9a4f0bcc57b.gif)
 
 
 ### Export Roster
