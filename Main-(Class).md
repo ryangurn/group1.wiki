@@ -1,8 +1,14 @@
-Gui class is made from Tkinter stuff? 
+Authors:
+(Group 1)
+Alex Archer
+Naser Alkhateri
+Ryan Gurnick
+Cory Ingram
+Sean Wilson
 
-TODO: This isn't really a class. Unsure what to call it. 
-
-Icons made by <a href="https://www.flaticon.com/authors/smashicons" title="Smashicons">Smashicons</a> from <a href="https://www.flaticon.com/" title="Flaticon"> www.flaticon.com</a>
+Priority credit to:
+Ryan Gurnick- 02/02/20  Creation
+Ryan Gurnick - 02/03/20 Last Updated
 
 ## Purpose
 
@@ -265,3 +271,6 @@ path2image():
 		return the default image
 ```
 
+# Citations
+
+Icons made by <a href="https://www.flaticon.com/authors/smashicons" title="Smashicons">Smashicons</a> from  www.flaticon.com

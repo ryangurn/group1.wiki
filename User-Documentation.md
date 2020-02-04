@@ -1,3 +1,14 @@
+Authors:
+(Group 1)
+Alex Archer
+Naser Alkhateri
+Ryan Gurnick
+Cory Ingram
+Sean Wilson
+
+Priority credit to:
+Ryan Gurnick - 02/03/20 Created
+
 # Cold Call Assist User Documentation
 
 ## Student Selection

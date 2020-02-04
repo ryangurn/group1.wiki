@@ -1,4 +1,17 @@
+Authors:
+(Group 1)
+Alex Archer
+Naser Alkhateri
+Ryan Gurnick
+Cory Ingram
+Sean Wilson
+
+Priority credit to:
+Ryan Gurnick- 01/23/20  Creation
+Alex Archer- 02/03/20 Last Updated
+
 # Cold Call System 
+
 # Software Design Specification
 
 ## Authors
@@ -79,7 +92,7 @@ We as a team have consolidated out communication process to the following.
   * If conversation happens in person we will take notes and continue the conversation online with Discord.
   * Online conversation that didn't originate in discord should be copied into or noted in Discord for logstics.
 2. Group members involved will be mentioned using '@<username>' which will trigger a Discord notification.
-  *Discord notifications will send to their PC and Phone immediately in a manner similar to a text message.  
+    *Discord notifications will send to their PC and Phone immediately in a manner similar to a text message.  
 3. If necessary the conversation will ensue and become formalized via Asana by generating a task or set of tasks which we call a thread. Many tasks will not make it to Asana to their their brief nature.
 4. We monitor the task(s) and their progress officially via Asana or through discord communications. 
 5. All formal decisions will be noted via Asana and Discord to ensure consistency among team members and to divide work in an equitable way.
@@ -89,7 +102,7 @@ We as a team have consolidated out communication process to the following.
 8. When completed and integrated as intended the thread will be closed.
 
 In summary, Discord will act as real time conversation that takes place asynchronously but allows for all of us to keep track of conversations. Discord will act as an extension of in person interactions allowing them to take place from great distances by providing text and voice communication. Then the information that gets refined from those conversations via discord and in person interactions is formalized in Asana and progress is tracked from there.
- 
+
 Asana: https://app.asana.com/ 
 Discord: https://discordapp.com/ 
 Office365: office.uoregon.edu  
@@ -124,11 +137,11 @@ Asana and a provided timesheet should provide all the logistical reporting tools
 | 2 | Complete initial SRS/SDS/PP | 1/17/20 | W2 |
 | 3 | Group decides on initial prototypes (GUI, Console, I/O Logic, etc) | 1/19/20 | W2 Weekend |
 | 4 | 1st Round of Prototypes (2-3 prototypes for 2-3 groups) | 1/21/20 @ 5pm | W3 |
-| 5 | Group Review of Prototype (Decide next round of prototypes) | 1/21/20 @ 5pm | W3 | 
+| 5 | Group Review of Prototype (Decide next round of prototypes) | 1/21/20 @ 5pm | W3 |
 | 6 | 2nd Round of Prototypes (2-3 more prototypes) | 1/28/20 @ 5pm | W4 |
-| 7 | Group Review of all framework Prototypes (Group meeting, figure out last prototype(s) or issues combining) | 1/28/20 @ 5pm | W4 | 
+| 7 | Group Review of all framework Prototypes (Group meeting, figure out last prototype(s) or issues combining) | 1/28/20 @ 5pm | W4 |
 | 8 | Confirm Roster, Display Manager and StudentQueue are integrated | 1/30 | W4 |
-| 9 | Add user accessibility features (Configuration manager) | 1/31 | W4 |  
+| 9 | Add user accessibility features (Configuration manager) | 1/31 | W4 |
 | 10 | Compare source code to SRS | 2/1 | W4
 | 11 | Final Prototype Finished and reviewed | 2/1/20 | W4 | 
 | 12 | Punch List Started | 2/1/20 | W4 |
@@ -148,5 +161,5 @@ We agreed as a group that prototyping would lend itself well to an iterative pro
 Our biggest risk is with underestimating the time any given task will take. With that in mind we have doubled our estimated hours needed at every step. The scheduled timeframe is also designed to try and anticipate that. There is hope but no guarantee that we could get ahead of schedule and begin working on the last 10% sooner. There is risk that we could get ahead of schedule and not utilize the extra time because we stick to the earlier schedule and the only prevention is to avoid that mentality.  
 
 We have risks in using cloud systems. We all have the capability to create local hard copies but as a communication tool if office365, asana, or discord were to be disrupted we would have communication issues that might add extra time to resolve. The risk is reduced since the only real consequence would be lost time and these are relatively experienced companies with robust software. We have alternatives like phones and computer labs if things get apocalyptic.  
- 
+
 We have risks inherent to group projects. People can get ill, can become overworked in other classes or otherwise overburdened and expectations can change rapidly. We all are reasonable people who understand the challenges and workloads of a student and as such we mitigate this issue by allowing some autonomy with decision making and the ability to work remotely. The responsibility is then not on meeting group schedules but on finishing something analogous to homework. The risks are that this adds an extra burden of communication. Which is hopefully mitigated by having a leader for a project and by having cloud communication tools.

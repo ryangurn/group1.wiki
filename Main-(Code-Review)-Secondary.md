@@ -1,10 +1,13 @@
-2/01 Created
+Authors:
+(Group 1)
+Alex Archer
+Naser Alkhateri
+Ryan Gurnick
+Cory Ingram
+Sean Wilson
 
-## Authors: 
-
-Ryan G. 2/01
-
-
+Priority credit to:
+Alex Archer- 02/1/20  Creation
 
 ```
 """

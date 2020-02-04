@@ -1,9 +1,13 @@
-2/01/20 - Created
+Authors:
+(Group 1)
+Alex Archer
+Naser Alkhateri
+Ryan Gurnick
+Cory Ingram
+Sean Wilson
 
-## Authors: 
-
-Alex A. 1/27
-Ryan G. 2/01
+Priority credit to:
+Ryan Gurnick - 02/01/20 Created
 
 ```python
 # Basic roster and student data structures

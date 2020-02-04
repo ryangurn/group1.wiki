@@ -1,8 +1,13 @@
-2/01/20 - Created
+Authors:
+(Group 1)
+Alex Archer
+Naser Alkhateri
+Ryan Gurnick
+Cory Ingram
+Sean Wilson
 
-## Authors: 
-
-Ryan G. 2/01
+Priority credit to:
+Ryan Gurnick - 02/01/20 Created
 
 ```python
 # queue data structure for main.py

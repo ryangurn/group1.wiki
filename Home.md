@@ -1,4 +1,14 @@
-Group 1 - Cold Calling Assistant 
+Authors:
+(Group 1)
+Alex Archer
+Naser Alkhateri
+Ryan Gurnick
+Cory Ingram
+Sean Wilson
+
+Priority credit to:
+Alex Archer- 01/21/20  Creation
+Ryan Gurnick - 02/03/20 Last Updated
 
 # Quick Links
 * [Project Plan](https://github.com/ryangurn/group1/wiki/Project-Plan)

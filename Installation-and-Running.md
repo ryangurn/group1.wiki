@@ -1,3 +1,15 @@
+Authors:
+(Group 1)
+Alex Archer
+Naser Alkhateri
+Ryan Gurnick
+Cory Ingram
+Sean Wilson
+
+Priority credit to:
+Ryan Gurnick- 01/31/20  Creation
+Sean Wilson - 02/03/20 Last Updated
+
 # Installation
 
 1. Go to [group1's repo](https://github.com/ryangurn/group1) and click the 'clone or download' button. Then click 'download zip'
