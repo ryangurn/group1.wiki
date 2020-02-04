@@ -27,19 +27,25 @@
 ![importroster](https://user-images.githubusercontent.com/46804230/73700637-e8eddf80-469b-11ea-9373-104d3c5867fd.gif)
 
 
-### Export Roster - use the export roster button to choose to export the roster data in csv, tsv or txt format
+### Export Roster
+Use the export roster button to choose to export the roster data in csv, tsv or txt format
 ![exportas](https://user-images.githubusercontent.com/46804230/73701144-6e25c400-469d-11ea-9764-4064217ab185.gif)
 
-### Use Pictures - Use this selection to either show or hide student pictures
+### Use Pictures
+Use this selection to either show or hide student pictures
 ![usepicssmall](https://user-images.githubusercontent.com/46804230/73701603-ee98f480-469e-11ea-8436-6f579c7cb008.gif)
 
-### Export Term Report - Exports the accumulated data for the entire term
+### Export Term Report
+Exports the accumulated data for the entire term
 
-### Open Data File - Opens the data file for easy editing
+### Open Data File
+Opens the data file for easy editing
 
-### Open Daily Log - Opens the daily log file for viewing
+### Open Daily Log
+Opens the daily log file for viewing
 
-### Exit - Quits the application saving all relevant data
+### Exit
+Quits the application saving all relevant data
 ![OTHEROPTIONS](https://user-images.githubusercontent.com/46804230/73701271-dd9bb380-469d-11ea-8110-ef447a1aba40.gif)
 
 
