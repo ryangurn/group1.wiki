@@ -129,13 +129,13 @@ Asana and a provided timesheet should provide all the logistical reporting tools
 | 7 | Group Review of all framework Prototypes (Group meeting, figure out last prototype(s) or issues combining) | 1/28/20 @ 5pm | W4 | 
 | 8 | Confirm Roster, Display Manager and StudentQueue are integrated | 1/30 | W4 |
 | 9 | Add user accessibility features (Configuration manager) | 1/31 | W4 |  
-|10 | Compare source code to SRS | 2/1 | W4
-| 8 | Final Prototype Finished and reviewed | 2/1/20 | W4 | 
-| 9 | Punch List Started | 2/1/20 | W4 |
-| 10 | Final Review (Punch List Completed) | 2/2/20 | W5 |
-| 11 | Monday Fires to Put out | 2/3/20 by 6:00 pm | W5 |
-| 12 | Final Review | 2/3/20 by 8:00 | W5 |
-| 13 | Completed Product | 2/3/20 by 10pm | W5 |
+| 10 | Compare source code to SRS | 2/1 | W4
+| 11 | Final Prototype Finished and reviewed | 2/1/20 | W4 | 
+| 12 | Punch List Started | 2/1/20 | W4 |
+| 13 | Final Review (Punch List Completed) | 2/2/20 | W5 |
+| 14 | Monday Fires to Put out | 2/3/20 by 6:00 pm | W5 |
+| 15 | Final Review | 2/3/20 by 8:00 | W5 |
+| 16 | Completed Product | 2/3/20 by 10pm | W5 |
 
 ## Rationale
 
