@@ -1,13 +1,16 @@
 Authors:
-(Group 1)
-Alex Archer
-Naser Alkhateri
-Ryan Gurnick
-Cory Ingram
-Sean Wilson
+
+* (Group 1)
+* Alex Archer
+* Naser Alkhateri
+* Ryan Gurnick
+* Cory Ingram
+* Sean Wilson
 
 Priority credit to:
+
 Alex Archer - 01/27/20 Created
+
 Ryan Gurnick - 02/3/20 Last Updated
 
 StudentQueue is a Queue designed to import/export a Roster of Students and hold them in a Queue for interaction. 

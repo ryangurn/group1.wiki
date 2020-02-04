@@ -1,12 +1,14 @@
 Authors:
-(Group 1)
-Alex Archer
-Naser Alkhateri
-Ryan Gurnick
-Cory Ingram
-Sean Wilson
+
+* (Group 1)
+* Alex Archer
+* Naser Alkhateri
+* Ryan Gurnick
+* Cory Ingram
+* Sean Wilson
 
 Priority credit to:
+
 Ryan Gurnick- 2/3/20  Creation
 
 The config class handles the configurations for the application and allow the user to control it with ease. **(NOTE: All configuration information is within the [Installing & Running Guide](Installation-and-Running)

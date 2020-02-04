@@ -1,12 +1,14 @@
 Authors:
-(Group 1)
-Alex Archer
-Naser Alkhateri
-Ryan Gurnick
-Cory Ingram
-Sean Wilson
 
-Priority credit to:
+* (Group 1)
+* Alex Archer
+* Naser Alkhateri
+* Ryan Gurnick
+* Cory Ingram
+* Sean Wilson
+
+Pririty credit to:
+
 Ryan Gurnick - 02/01/20 Created
 
 ```python
