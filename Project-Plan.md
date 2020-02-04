@@ -5,7 +5,7 @@
 
 | Authors |
 | --- |
-| A. Archer (aa) - 1/17/2020, 1/27/20 |
+| A. Archer (aa) - 1/17/2020, 1/27/20, 2/2/20, 2/3/20|
 | R. Gurnick (rg) - 1/23/2020 |
 
 ## Project Plan Revision History
@@ -15,6 +15,9 @@
 |1/23/2020 | rg | Working on solidifying decision making process |
 |1/23/2020 | rg | Working on adding extra specificity to communication procedures. |
 |1/23/2020 | rg | Continuing to work on communication and decision processes. In addition to milestones (they need to be more concrete) |
+|1/27/20 | aa | continuing review work|
+|2/2/20 | aa | review prof comment from meeting |
+|2/3/20| aa | calendar update |
 
 
 ## Project Plan
@@ -23,7 +26,7 @@
 
 Our team will generally organize in two or more groups of two people with one person from the team reserved for management tasks logistics. The person with oversight will be given the responsibility of ensuring cohesion of documentation and workload for the specific period. We all look at the tasks presented and delegate based on skillset and availability during the given time period. We have strong connectivity with cloud communication and storage so we can be very mobile and work remotely easily. The goal is no one person feels under or overworked unless we all feel the same. 
 
-Each of our team members is listed below with some things that they are interested in or specialize in. These traits generally help influence who works on what.
+Since we lack formal job descriptions or titles we refused a hierarchy of that sort. Instead we balance work based on previous experience, interest and ability. Each of our team members is listed below with some things that they are interested in or specialize in. These traits generally help influence who works on what. 
 
 Ryan Gurnick: Ryan is am comfortable with programming in most languages however, he is not specifically great with GUI's. Ryan is fairly comfortable with writing documentation for programmers or for business people. 
 
@@ -77,10 +80,10 @@ We as a team have consolidated out communication process to the following.
   * Online conversation that didn't originate in discord should be copied into or noted in Discord for logstics.
 2. Group members involved will be mentioned using '@<username>' which will trigger a Discord notification.
   *Discord notifications will send to their PC and Phone immediately in a manner similar to a text message.  
-3. Conversation will ensue and become formalized via Asana by generating a task or set of tasks which we call a thread.
-4. We monitor the task(s) and their progress officially via Asana. 
+3. If necessary the conversation will ensue and become formalized via Asana by generating a task or set of tasks which we call a thread. Many tasks will not make it to Asana to their their brief nature.
+4. We monitor the task(s) and their progress officially via Asana or through discord communications. 
 5. All formal decisions will be noted via Asana and Discord to ensure consistency among team members and to divide work in an equitable way.
-6. Team members will be assigned to specific task(s) and will record official progress on the thread within Asana and a cloud housted time sheet.
+6. Team members will be assigned to specific task(s) if necessary and will record official progress on the thread within Asana and a cloud housted time sheet.
 7. The Asana thread will change states and have tags denoting what state it is currently in. 
   * Things like work in progress, testing, waiting, etc;
 8. When completed and integrated as intended the thread will be closed.
@@ -95,19 +98,18 @@ Office365: office.uoregon.edu
 
 1. Refine on SRS, SDS, Project Plan after attempting to prototype some ideas 
 2. Complete revisions to initial SRS, SDS, and Project Plan.  
-3. Complete Development, & Testing of I/O components to read CSV/TSV.  
-4. Complete Development, Integration, & Testing of Student class data structure. 
-5. Complete Development, Integration, & Testing of Roster class data structure to include Student class. 
+2. Complete Roster and Student data structure prototype
+3. Complete StudentQueue prototype
+4. Complete GUI framework prototype
+5. Complete Roster I/O components to read CSV/TSV into Student Objects.
 6. Complete Development, Integration, & Testing of StudentQueue data structure with Import & Export components. 
-7. Complete Development, Integration, & Testing of the I/O with StudentQueue and Roster.  
-8. Complete Development, Integration, & Testing of GUI framework. 
-9. Complete Development, Integration, & Testing of StudentQueue and GUI. 
-10. Complete Development, Integration, & Testing of display components (app, roster, reporting, settings, dashboard) 
-11. Produce comprehensive testing data set from SRS.  
-12. Complete full unit and feature testing throughout the application.
-<!-- I dont like this one above -->  
-13. Bundle the application into an easy installer or app. 
-14. Complete user, installation and technical documentation.
+8. Complete Development, Integration, & Testing of GUI framework.
+9. Complete Development, Integration, of Display Manager, Roster and StudentQueue elements.
+10. Complete user configuration options
+11. Drafts of SRS/SDS/PP   
+14. Complete Class Required Documentation (User Manual, Readme, Install)
+15. Final Check off and Turn In
+16. Pizza party.
 
 If there will be groupings the groups and group leaders will be delegated before each round of prototyping.
 
