@@ -19,7 +19,7 @@
 3. Run `./start.sh`
 <img width="620" alt="Screen Shot 2020-02-03 at 11 50 10 AM" src="https://user-images.githubusercontent.com/46804230/73686281-8802df00-467c-11ea-9b33-9b6caf9b027f.png">
 
-4. The graphical user interface will launch and start the application from there initially with placeholder data until a roster file is selected using the 'import roster' feature
+4. The graphical user interface will then launch and start the application initially with placeholder data until a roster file is selected using the 'import roster' feature
 <img width="1440" alt="Screen Shot 2020-02-03 at 11 51 11 AM" src="https://user-images.githubusercontent.com/46804230/73686375-b2549c80-467c-11ea-9130-525a5fbe7e68.png">
 
 ## Features
