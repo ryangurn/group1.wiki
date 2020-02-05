@@ -30,12 +30,9 @@ Ryan Gurnick- 02/02/20  Last Updated
 | N. Alkhateri (na) - 1/15/2020 |
 | A. Archer (aa) - 1/16/2020 |
 
-## SRS Revision History
+## SDS Revision History
 | Date | Author | Description |
 | --- | --- | --- |
-|4/30/2019 | ajh  | Created the initial document |
-|5/3/2019 | ajh | Finished "Section 0 - How to use this template." with a discussion of IEEE concerns, viewpoints, and views. |
-| 5/6/2019 | ajh | Removed the section entitled "If this template does not seem right for you..." which discussed the IEEE "concerns, views, and viewpoints" |
 | 1/15/2020 | rg | Updating template to project 1 design information |
 | 1/15/2020 | rg | Adding software architecture (section 3), and design rationales (whole doc) |
 | 1/16/2020 | na | Providing additional context to software components (section 4), providing escriptions for static models |
