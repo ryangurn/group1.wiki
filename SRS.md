@@ -4,7 +4,6 @@
 
 | Authors |
 | --- |
-| A. Hornof (ajh) - 5/6/2019 |
 | S. Wilson (spw) - 1/16/2020 |
 | C. Ingram (cti) - 1/16/2020 |
 | R. Gurnick (rg) - 1/15/2020 |
